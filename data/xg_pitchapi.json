@@ -1162,6 +1162,24 @@
         "goles_visitante": 1,
         "xg_local": 0.82,
         "xg_visitante": 0.34
+      },
+      "m_3N7OsF": {
+        "fecha": "2026-11-27",
+        "local": "Levante",
+        "visitante": "Racing Santander",
+        "goles_local": 1,
+        "goles_visitante": 3,
+        "xg_local": 1.35,
+        "xg_visitante": 1.79
+      },
+      "m_08z59s": {
+        "fecha": "2026-11-28",
+        "local": "Real Betis",
+        "visitante": "Rayo Vallecano",
+        "goles_local": 0,
+        "goles_visitante": 1,
+        "xg_local": 0.77,
+        "xg_visitante": 0.79
       }
     },
     "SP2": {
@@ -2613,6 +2631,24 @@
         "goles_visitante": 3,
         "xg_local": 2.69,
         "xg_visitante": 2.51
+      },
+      "m_3apPNq": {
+        "fecha": "2026-11-27",
+        "local": "Leganés",
+        "visitante": "Sabadell",
+        "goles_local": 0,
+        "goles_visitante": 0,
+        "xg_local": 1.45,
+        "xg_visitante": 0.44
+      },
+      "m_0TfwmS": {
+        "fecha": "2026-11-28",
+        "local": "Las Palmas",
+        "visitante": "FC Andorra",
+        "goles_local": 4,
+        "goles_visitante": 1,
+        "xg_local": 1.67,
+        "xg_visitante": 0.6
       }
     }
   }
