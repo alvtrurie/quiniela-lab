@@ -1180,6 +1180,42 @@
         "goles_visitante": 1,
         "xg_local": 0.77,
         "xg_visitante": 0.79
+      },
+      "m_29RFV7": {
+        "fecha": "2026-11-28",
+        "local": "Málaga",
+        "visitante": "Athletic Club",
+        "goles_local": 3,
+        "goles_visitante": 4,
+        "xg_local": 2.04,
+        "xg_visitante": 3.87
+      },
+      "m_0Ug8cm": {
+        "fecha": "2026-11-28",
+        "local": "Elche",
+        "visitante": "Atlético Madrid",
+        "goles_local": 2,
+        "goles_visitante": 3,
+        "xg_local": 0.8,
+        "xg_visitante": 2.16
+      },
+      "m_3rnAZg": {
+        "fecha": "2026-11-28",
+        "local": "Real Madrid",
+        "visitante": "Deportivo Alavés",
+        "goles_local": 1,
+        "goles_visitante": 2,
+        "xg_local": 2.04,
+        "xg_visitante": 1.36
+      },
+      "m_33dRGf": {
+        "fecha": "2026-11-29",
+        "local": "Valencia",
+        "visitante": "Osasuna",
+        "goles_local": 1,
+        "goles_visitante": 1,
+        "xg_local": 0.62,
+        "xg_visitante": 0.86
       }
     },
     "SP2": {
@@ -2649,6 +2685,51 @@
         "goles_visitante": 1,
         "xg_local": 1.67,
         "xg_visitante": 0.6
+      },
+      "m_00bByx": {
+        "fecha": "2026-11-28",
+        "local": "Albacete",
+        "visitante": "Tenerife",
+        "goles_local": 4,
+        "goles_visitante": 0,
+        "xg_local": 1.42,
+        "xg_visitante": 0.63
+      },
+      "m_45oVfC": {
+        "fecha": "2026-11-28",
+        "local": "Eldense",
+        "visitante": "Girona",
+        "goles_local": 3,
+        "goles_visitante": 2,
+        "xg_local": 1.92,
+        "xg_visitante": 1.22
+      },
+      "m_3oLeeS": {
+        "fecha": "2026-11-28",
+        "local": "Eibar",
+        "visitante": "Burgos CF",
+        "goles_local": 3,
+        "goles_visitante": 0,
+        "xg_local": 2.72,
+        "xg_visitante": 0.96
+      },
+      "m_36GeGl": {
+        "fecha": "2026-11-28",
+        "local": "Real Valladolid",
+        "visitante": "Real Sociedad B",
+        "goles_local": 3,
+        "goles_visitante": 1,
+        "xg_local": 3.03,
+        "xg_visitante": 1.52
+      },
+      "m_3wuEI8": {
+        "fecha": "2026-11-29",
+        "local": "Granada",
+        "visitante": "AD Ceuta FC",
+        "goles_local": 3,
+        "goles_visitante": 1,
+        "xg_local": 2.95,
+        "xg_visitante": 0.5
       }
     }
   }
