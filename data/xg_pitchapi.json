@@ -1216,6 +1216,33 @@
         "goles_visitante": 1,
         "xg_local": 0.62,
         "xg_visitante": 0.86
+      },
+      "m_4fVjJA": {
+        "fecha": "2026-11-29",
+        "local": "Deportivo A Coruña",
+        "visitante": "Barcelona",
+        "goles_local": 1,
+        "goles_visitante": 5,
+        "xg_local": 1.32,
+        "xg_visitante": 2.95
+      },
+      "m_3WXB3J": {
+        "fecha": "2026-11-29",
+        "local": "Celta Vigo",
+        "visitante": "Villarreal",
+        "goles_local": 1,
+        "goles_visitante": 2,
+        "xg_local": 0.97,
+        "xg_visitante": 1.06
+      },
+      "m_2Yqjou": {
+        "fecha": "2026-11-29",
+        "local": "Real Sociedad",
+        "visitante": "Sevilla",
+        "goles_local": 2,
+        "goles_visitante": 4,
+        "xg_local": 1.31,
+        "xg_visitante": 1.29
       }
     },
     "SP2": {
@@ -2729,6 +2756,33 @@
         "goles_local": 3,
         "goles_visitante": 1,
         "xg_local": 2.95,
+        "xg_visitante": 0.5
+      },
+      "m_2YIQQT": {
+        "fecha": "2026-11-29",
+        "local": "Mallorca",
+        "visitante": "Castellón",
+        "goles_local": 0,
+        "goles_visitante": 0,
+        "xg_local": 0.38,
+        "xg_visitante": 1.33
+      },
+      "m_0HftzC": {
+        "fecha": "2026-11-29",
+        "local": "Cádiz",
+        "visitante": "Córdoba",
+        "goles_local": 1,
+        "goles_visitante": 3,
+        "xg_local": 1.69,
+        "xg_visitante": 1.17
+      },
+      "m_1OReyt": {
+        "fecha": "2026-11-29",
+        "local": "Almería",
+        "visitante": "Sporting Gijón",
+        "goles_local": 1,
+        "goles_visitante": 0,
+        "xg_local": 0.31,
         "xg_visitante": 0.5
       }
     }

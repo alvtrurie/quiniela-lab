@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-29T16:14:18.790394+00:00",
+  "actualizado": "2026-11-30T20:13:22.988981+00:00",
   "temporada": "2026-2027",
   "fuente": "football-data.co.uk",
   "competiciones": {
@@ -1035,6 +1035,78 @@
         "goles_local": "1",
         "goles_visitante": "1",
         "resultado": "D"
+      },
+      {
+        "fecha": "27/11/2026",
+        "local": "Levante",
+        "visitante": "Santander",
+        "goles_local": "1",
+        "goles_visitante": "3",
+        "resultado": "A"
+      },
+      {
+        "fecha": "28/11/2026",
+        "local": "Betis",
+        "visitante": "Vallecano",
+        "goles_local": "0",
+        "goles_visitante": "1",
+        "resultado": "A"
+      },
+      {
+        "fecha": "28/11/2026",
+        "local": "Malaga",
+        "visitante": "Ath Bilbao",
+        "goles_local": "3",
+        "goles_visitante": "4",
+        "resultado": "A"
+      },
+      {
+        "fecha": "28/11/2026",
+        "local": "Elche",
+        "visitante": "Ath Madrid",
+        "goles_local": "2",
+        "goles_visitante": "3",
+        "resultado": "A"
+      },
+      {
+        "fecha": "28/11/2026",
+        "local": "Real Madrid",
+        "visitante": "Alaves",
+        "goles_local": "1",
+        "goles_visitante": "2",
+        "resultado": "A"
+      },
+      {
+        "fecha": "29/11/2026",
+        "local": "Valencia",
+        "visitante": "Osasuna",
+        "goles_local": "1",
+        "goles_visitante": "1",
+        "resultado": "D"
+      },
+      {
+        "fecha": "29/11/2026",
+        "local": "La Coruna",
+        "visitante": "Barcelona",
+        "goles_local": "1",
+        "goles_visitante": "5",
+        "resultado": "A"
+      },
+      {
+        "fecha": "29/11/2026",
+        "local": "Celta",
+        "visitante": "Villarreal",
+        "goles_local": "1",
+        "goles_visitante": "2",
+        "resultado": "A"
+      },
+      {
+        "fecha": "29/11/2026",
+        "local": "Sociedad",
+        "visitante": "Sevilla",
+        "goles_local": "2",
+        "goles_visitante": "4",
+        "resultado": "A"
       }
     ],
     "SP2": [
@@ -2333,6 +2405,86 @@
         "goles_local": "2",
         "goles_visitante": "3",
         "resultado": "A"
+      },
+      {
+        "fecha": "27/11/2026",
+        "local": "Leganes",
+        "visitante": "Sabadell",
+        "goles_local": "0",
+        "goles_visitante": "0",
+        "resultado": "D"
+      },
+      {
+        "fecha": "28/11/2026",
+        "local": "Las Palmas",
+        "visitante": "Andorra",
+        "goles_local": "4",
+        "goles_visitante": "1",
+        "resultado": "H"
+      },
+      {
+        "fecha": "28/11/2026",
+        "local": "Albacete",
+        "visitante": "Tenerife",
+        "goles_local": "4",
+        "goles_visitante": "0",
+        "resultado": "H"
+      },
+      {
+        "fecha": "28/11/2026",
+        "local": "Eldense",
+        "visitante": "Girona",
+        "goles_local": "3",
+        "goles_visitante": "2",
+        "resultado": "H"
+      },
+      {
+        "fecha": "28/11/2026",
+        "local": "Eibar",
+        "visitante": "Burgos",
+        "goles_local": "3",
+        "goles_visitante": "0",
+        "resultado": "H"
+      },
+      {
+        "fecha": "28/11/2026",
+        "local": "Valladolid",
+        "visitante": "Sociedad B",
+        "goles_local": "3",
+        "goles_visitante": "1",
+        "resultado": "H"
+      },
+      {
+        "fecha": "29/11/2026",
+        "local": "Granada",
+        "visitante": "Ceuta",
+        "goles_local": "3",
+        "goles_visitante": "1",
+        "resultado": "H"
+      },
+      {
+        "fecha": "29/11/2026",
+        "local": "Mallorca",
+        "visitante": "Castellon",
+        "goles_local": "0",
+        "goles_visitante": "0",
+        "resultado": "D"
+      },
+      {
+        "fecha": "29/11/2026",
+        "local": "Cadiz",
+        "visitante": "Cordoba",
+        "goles_local": "1",
+        "goles_visitante": "3",
+        "resultado": "A"
+      },
+      {
+        "fecha": "29/11/2026",
+        "local": "Almeria",
+        "visitante": "Sp Gijon",
+        "goles_local": "1",
+        "goles_visitante": "0",
+        "resultado": "H"
       }
     ]
   }
