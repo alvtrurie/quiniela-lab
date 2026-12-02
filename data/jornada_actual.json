@@ -1,8 +1,8 @@
 {
-  "numero": 25,
+  "numero": 26,
   "temporada": "2026-2027",
-  "fecha_inicio": "2026-11-28",
-  "fecha_fin": "2026-11-30",
+  "fecha_inicio": "2026-12-01",
+  "fecha_fin": "2026-12-03",
   "estado": "verificada",
   "verificacion": "Composición y fechas extraídas de quinielafutbol",
   "fuentes": [
@@ -11,91 +11,91 @@
   "partidos": [
     {
       "posicion": 1,
-      "local": "Betis",
-      "visitante": "Rayo Vallecano",
+      "local": "Real Sociedad",
+      "visitante": "Real Madrid",
       "liga": null
     },
     {
       "posicion": 2,
-      "local": "Málaga",
-      "visitante": "Athletic Club",
+      "local": "Albacete",
+      "visitante": "Las Palmas",
       "liga": null
     },
     {
       "posicion": 3,
-      "local": "Elche",
-      "visitante": "At. Madrid",
+      "local": "Fc Cartagena",
+      "visitante": "Elche",
       "liga": null
     },
     {
       "posicion": 4,
-      "local": "Real Madrid",
-      "visitante": "Alavés",
+      "local": "Cd Extremadura",
+      "visitante": "Betis",
       "liga": null
     },
     {
       "posicion": 5,
-      "local": "Valencia",
-      "visitante": "Osasuna",
+      "local": "Cd Numancia",
+      "visitante": "Athletic Club",
       "liga": null
     },
     {
       "posicion": 6,
-      "local": "Deportivo",
-      "visitante": "Barcelona",
+      "local": "Mirandés",
+      "visitante": "Leganés",
       "liga": null
     },
     {
       "posicion": 7,
-      "local": "Celta",
-      "visitante": "Villarreal",
+      "local": "Almería",
+      "visitante": "Granada",
       "liga": null
     },
     {
       "posicion": 8,
-      "local": "Real Sociedad",
-      "visitante": "Sevilla",
+      "local": "Cf Rayo Majadahonda",
+      "visitante": "Mallorca",
       "liga": null
     },
     {
       "posicion": 9,
-      "local": "Las Palmas",
-      "visitante": "Andorra",
+      "local": "Sestao Rc",
+      "visitante": "Villarreal",
       "liga": null
     },
     {
       "posicion": 10,
-      "local": "Albacete",
-      "visitante": "Tenerife",
+      "local": "Cd Atlético Paso",
+      "visitante": "Sevilla",
       "liga": null
     },
     {
       "posicion": 11,
-      "local": "Eibar",
-      "visitante": "Burgos",
+      "local": "Sd Amorebieta",
+      "visitante": "Osasuna",
       "liga": null
     },
     {
       "posicion": 12,
-      "local": "Granada",
-      "visitante": "Ceuta",
+      "local": "R. Zaragoza",
+      "visitante": "Burgos",
       "liga": null
     },
     {
       "posicion": 13,
-      "local": "Mallorca",
-      "visitante": "Castellón",
+      "local": "Cd Coria",
+      "visitante": "Málaga",
       "liga": null
     },
     {
       "posicion": 14,
-      "local": "Almería",
-      "visitante": "Sporting",
+      "local": "R Jaén Cf",
+      "visitante": "Valencia",
       "liga": null
     }
   ],
   "pleno": {
-    "local": "Espanyol",
-    "visitante": "Getafe"
+    "local": "Barcelona",
+    "visitante": "At. Madrid"
   }
 }
