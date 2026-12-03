@@ -1252,6 +1252,24 @@
         "goles_visitante": 0,
         "xg_local": 1.42,
         "xg_visitante": 0.46
+      },
+      "m_44JFxH": {
+        "fecha": "2026-12-02",
+        "local": "Real Sociedad",
+        "visitante": "Real Madrid",
+        "goles_local": 0,
+        "goles_visitante": 4,
+        "xg_local": 0.25,
+        "xg_visitante": 1.75
+      },
+      "m_0fuQ35": {
+        "fecha": "2026-12-02",
+        "local": "Barcelona",
+        "visitante": "Atlético Madrid",
+        "goles_local": 2,
+        "goles_visitante": 1,
+        "xg_local": 2.2,
+        "xg_visitante": 0.42
       }
     },
     "SP2": {
