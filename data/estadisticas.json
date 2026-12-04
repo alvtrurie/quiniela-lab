@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-03T09:00:24.487694+00:00",
+  "actualizado": "2026-12-04T15:56:28.007217+00:00",
   "temporada": "2026-2027",
   "fuente": "football-data.co.uk",
   "competiciones": {
@@ -1115,6 +1115,22 @@
         "goles_local": "0",
         "goles_visitante": "0",
         "resultado": "D"
+      },
+      {
+        "fecha": "02/12/2026",
+        "local": "Sociedad",
+        "visitante": "Real Madrid",
+        "goles_local": "0",
+        "goles_visitante": "4",
+        "resultado": "A"
+      },
+      {
+        "fecha": "02/12/2026",
+        "local": "Barcelona",
+        "visitante": "Ath Madrid",
+        "goles_local": "2",
+        "goles_visitante": "1",
+        "resultado": "H"
       }
     ],
     "SP2": [
