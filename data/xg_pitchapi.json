@@ -1270,6 +1270,24 @@
         "goles_visitante": 1,
         "xg_local": 2.2,
         "xg_visitante": 0.42
+      },
+      "m_3lOups": {
+        "fecha": "2026-12-04",
+        "local": "Deportivo Alavés",
+        "visitante": "Espanyol",
+        "goles_local": 2,
+        "goles_visitante": 2,
+        "xg_local": 2.62,
+        "xg_visitante": 1.31
+      },
+      "m_3vr3oj": {
+        "fecha": "2026-12-05",
+        "local": "Racing Santander",
+        "visitante": "Deportivo A Coruña",
+        "goles_local": 1,
+        "goles_visitante": 2,
+        "xg_local": 1.91,
+        "xg_visitante": 0.9
       }
     },
     "SP2": {
@@ -2820,6 +2838,15 @@
         "goles_visitante": 2,
         "xg_local": 1.84,
         "xg_visitante": 2.68
+      },
+      "m_2E7Q4M": {
+        "fecha": "2026-12-05",
+        "local": "Real Sociedad B",
+        "visitante": "Leganés",
+        "goles_local": 2,
+        "goles_visitante": 0,
+        "xg_local": 0.72,
+        "xg_visitante": 0.27
       }
     }
   }
