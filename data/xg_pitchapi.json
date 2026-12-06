@@ -1288,6 +1288,42 @@
         "goles_visitante": 2,
         "xg_local": 1.91,
         "xg_visitante": 0.9
+      },
+      "m_28uqzt": {
+        "fecha": "2026-12-05",
+        "local": "Rayo Vallecano",
+        "visitante": "Levante",
+        "goles_local": 2,
+        "goles_visitante": 1,
+        "xg_local": 3.06,
+        "xg_visitante": 0.9
+      },
+      "m_1Phfld": {
+        "fecha": "2026-12-05",
+        "local": "Villarreal",
+        "visitante": "Real Sociedad",
+        "goles_local": 3,
+        "goles_visitante": 1,
+        "xg_local": 2.13,
+        "xg_visitante": 0.73
+      },
+      "m_0ntmar": {
+        "fecha": "2026-12-05",
+        "local": "Barcelona",
+        "visitante": "Celta Vigo",
+        "goles_local": 4,
+        "goles_visitante": 1,
+        "xg_local": 3.32,
+        "xg_visitante": 1.05
+      },
+      "m_4Vrs6K": {
+        "fecha": "2026-12-06",
+        "local": "Osasuna",
+        "visitante": "Elche",
+        "goles_local": 2,
+        "goles_visitante": 0,
+        "xg_local": 1.73,
+        "xg_visitante": 1.25
       }
     },
     "SP2": {
@@ -2847,6 +2883,42 @@
         "goles_visitante": 0,
         "xg_local": 0.72,
         "xg_visitante": 0.27
+      },
+      "m_4NgDiF": {
+        "fecha": "2026-12-05",
+        "local": "Sabadell",
+        "visitante": "Eibar",
+        "goles_local": 0,
+        "goles_visitante": 0,
+        "xg_local": 1.13,
+        "xg_visitante": 0.62
+      },
+      "m_1h1tDg": {
+        "fecha": "2026-12-05",
+        "local": "FC Andorra",
+        "visitante": "Real Oviedo",
+        "goles_local": 1,
+        "goles_visitante": 0,
+        "xg_local": 1.16,
+        "xg_visitante": 0.5
+      },
+      "m_3MDl0B": {
+        "fecha": "2026-12-05",
+        "local": "Tenerife",
+        "visitante": "Eldense",
+        "goles_local": 1,
+        "goles_visitante": 1,
+        "xg_local": 1.18,
+        "xg_visitante": 1.29
+      },
+      "m_0Tsoob": {
+        "fecha": "2026-12-06",
+        "local": "Celta Fortuna",
+        "visitante": "Mallorca",
+        "goles_local": 0,
+        "goles_visitante": 1,
+        "xg_local": 0.3,
+        "xg_visitante": 1.11
       }
     }
   }
