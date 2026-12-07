@@ -1324,6 +1324,33 @@
         "goles_visitante": 0,
         "xg_local": 1.73,
         "xg_visitante": 1.25
+      },
+      "m_01uOvF": {
+        "fecha": "2026-12-06",
+        "local": "Athletic Club",
+        "visitante": "Real Madrid",
+        "goles_local": 1,
+        "goles_visitante": 1,
+        "xg_local": 1.1,
+        "xg_visitante": 0.75
+      },
+      "m_0qKSVy": {
+        "fecha": "2026-12-06",
+        "local": "Getafe",
+        "visitante": "Valencia",
+        "goles_local": 0,
+        "goles_visitante": 3,
+        "xg_local": 1.35,
+        "xg_visitante": 2.08
+      },
+      "m_2Q1o5z": {
+        "fecha": "2026-12-06",
+        "local": "Atlético Madrid",
+        "visitante": "Real Betis",
+        "goles_local": 5,
+        "goles_visitante": 6,
+        "xg_local": 3.23,
+        "xg_visitante": 1.86
       }
     },
     "SP2": {
@@ -2919,6 +2946,60 @@
         "goles_visitante": 1,
         "xg_local": 0.3,
         "xg_visitante": 1.11
+      },
+      "m_2qBX2c": {
+        "fecha": "2026-12-06",
+        "local": "Castellón",
+        "visitante": "Almería",
+        "goles_local": 2,
+        "goles_visitante": 0,
+        "xg_local": 1.55,
+        "xg_visitante": 0.18
+      },
+      "m_30LQyI": {
+        "fecha": "2026-12-06",
+        "local": "AD Ceuta FC",
+        "visitante": "Albacete",
+        "goles_local": 0,
+        "goles_visitante": 0,
+        "xg_local": 0.79,
+        "xg_visitante": 1.58
+      },
+      "m_08droe": {
+        "fecha": "2026-12-06",
+        "local": "Sporting Gijón",
+        "visitante": "Granada",
+        "goles_local": 0,
+        "goles_visitante": 0,
+        "xg_local": 1.06,
+        "xg_visitante": 0.14
+      },
+      "m_07hL1E": {
+        "fecha": "2026-12-06",
+        "local": "Girona",
+        "visitante": "Real Valladolid",
+        "goles_local": 2,
+        "goles_visitante": 0,
+        "xg_local": 0.89,
+        "xg_visitante": 0.64
+      },
+      "m_0Is5Vf": {
+        "fecha": "2026-12-07",
+        "local": "Burgos CF",
+        "visitante": "Cádiz",
+        "goles_local": 4,
+        "goles_visitante": 3,
+        "xg_local": 1.95,
+        "xg_visitante": 1.33
+      },
+      "m_1Jgw2N": {
+        "fecha": "2026-12-07",
+        "local": "Córdoba",
+        "visitante": "Las Palmas",
+        "goles_local": 4,
+        "goles_visitante": 1,
+        "xg_local": 2.75,
+        "xg_visitante": 1.21
       }
     }
   }
