@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07T20:44:54.615062+00:00",
+  "actualizado": "2026-12-08T19:30:08.967227+00:00",
   "temporada": "2026-2027",
   "fuente": "football-data.co.uk",
   "competiciones": {
@@ -1129,6 +1129,86 @@
         "local": "Barcelona",
         "visitante": "Ath Madrid",
         "goles_local": "2",
+        "goles_visitante": "1",
+        "resultado": "H"
+      },
+      {
+        "fecha": "04/12/2026",
+        "local": "Alaves",
+        "visitante": "Espanol",
+        "goles_local": "2",
+        "goles_visitante": "2",
+        "resultado": "D"
+      },
+      {
+        "fecha": "05/12/2026",
+        "local": "Santander",
+        "visitante": "La Coruna",
+        "goles_local": "1",
+        "goles_visitante": "2",
+        "resultado": "A"
+      },
+      {
+        "fecha": "05/12/2026",
+        "local": "Vallecano",
+        "visitante": "Levante",
+        "goles_local": "2",
+        "goles_visitante": "1",
+        "resultado": "H"
+      },
+      {
+        "fecha": "05/12/2026",
+        "local": "Villarreal",
+        "visitante": "Sociedad",
+        "goles_local": "3",
+        "goles_visitante": "1",
+        "resultado": "H"
+      },
+      {
+        "fecha": "05/12/2026",
+        "local": "Barcelona",
+        "visitante": "Celta",
+        "goles_local": "4",
+        "goles_visitante": "1",
+        "resultado": "H"
+      },
+      {
+        "fecha": "06/12/2026",
+        "local": "Osasuna",
+        "visitante": "Elche",
+        "goles_local": "2",
+        "goles_visitante": "0",
+        "resultado": "H"
+      },
+      {
+        "fecha": "06/12/2026",
+        "local": "Ath Bilbao",
+        "visitante": "Real Madrid",
+        "goles_local": "1",
+        "goles_visitante": "1",
+        "resultado": "D"
+      },
+      {
+        "fecha": "06/12/2026",
+        "local": "Getafe",
+        "visitante": "Valencia",
+        "goles_local": "0",
+        "goles_visitante": "3",
+        "resultado": "A"
+      },
+      {
+        "fecha": "06/12/2026",
+        "local": "Ath Madrid",
+        "visitante": "Betis",
+        "goles_local": "5",
+        "goles_visitante": "6",
+        "resultado": "A"
+      },
+      {
+        "fecha": "07/12/2026",
+        "local": "Sevilla",
+        "visitante": "Malaga",
+        "goles_local": "6",
         "goles_visitante": "1",
         "resultado": "H"
       }
@@ -2517,6 +2597,94 @@
         "goles_local": "2",
         "goles_visitante": "2",
         "resultado": "D"
+      },
+      {
+        "fecha": "05/12/2026",
+        "local": "Sociedad B",
+        "visitante": "Leganes",
+        "goles_local": "2",
+        "goles_visitante": "0",
+        "resultado": "H"
+      },
+      {
+        "fecha": "05/12/2026",
+        "local": "Sabadell",
+        "visitante": "Eibar",
+        "goles_local": "0",
+        "goles_visitante": "0",
+        "resultado": "D"
+      },
+      {
+        "fecha": "05/12/2026",
+        "local": "Andorra",
+        "visitante": "Oviedo",
+        "goles_local": "1",
+        "goles_visitante": "0",
+        "resultado": "H"
+      },
+      {
+        "fecha": "05/12/2026",
+        "local": "Tenerife",
+        "visitante": "Eldense",
+        "goles_local": "1",
+        "goles_visitante": "1",
+        "resultado": "D"
+      },
+      {
+        "fecha": "06/12/2026",
+        "local": "Celta B",
+        "visitante": "Mallorca",
+        "goles_local": "0",
+        "goles_visitante": "1",
+        "resultado": "A"
+      },
+      {
+        "fecha": "06/12/2026",
+        "local": "Castellon",
+        "visitante": "Almeria",
+        "goles_local": "2",
+        "goles_visitante": "0",
+        "resultado": "H"
+      },
+      {
+        "fecha": "06/12/2026",
+        "local": "Ceuta",
+        "visitante": "Albacete",
+        "goles_local": "0",
+        "goles_visitante": "0",
+        "resultado": "D"
+      },
+      {
+        "fecha": "06/12/2026",
+        "local": "Sp Gijon",
+        "visitante": "Granada",
+        "goles_local": "0",
+        "goles_visitante": "0",
+        "resultado": "D"
+      },
+      {
+        "fecha": "06/12/2026",
+        "local": "Girona",
+        "visitante": "Valladolid",
+        "goles_local": "2",
+        "goles_visitante": "0",
+        "resultado": "H"
+      },
+      {
+        "fecha": "07/12/2026",
+        "local": "Burgos",
+        "visitante": "Cadiz",
+        "goles_local": "4",
+        "goles_visitante": "3",
+        "resultado": "H"
+      },
+      {
+        "fecha": "07/12/2026",
+        "local": "Cordoba",
+        "visitante": "Las Palmas",
+        "goles_local": "4",
+        "goles_visitante": "1",
+        "resultado": "H"
       }
     ]
   }

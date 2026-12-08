@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07T20:44:56.519087+00:00",
+  "actualizado": "2026-12-08T19:30:11.134878+00:00",
   "fuente": "ESPN scoreboard, resultados públicos no oficiales",
   "competiciones": {
     "LIGAF": [
@@ -857,6 +857,42 @@
         "goles_visitante": 0,
         "resultado": "H",
         "id": "401882449"
+      },
+      {
+        "fecha": "2026-12-08",
+        "local": "Athletic Club",
+        "visitante": "Alavés",
+        "goles_local": 2,
+        "goles_visitante": 2,
+        "resultado": "D",
+        "id": "401882444"
+      },
+      {
+        "fecha": "2026-12-08",
+        "local": "FC Badalona",
+        "visitante": "Valencia",
+        "goles_local": 3,
+        "goles_visitante": 2,
+        "resultado": "H",
+        "id": "401882439"
+      },
+      {
+        "fecha": "2026-12-08",
+        "local": "Atlético Madrid",
+        "visitante": "Tenerife",
+        "goles_local": 1,
+        "goles_visitante": 0,
+        "resultado": "H",
+        "id": "401882443"
+      },
+      {
+        "fecha": "2026-12-08",
+        "local": "Barcelona",
+        "visitante": "Espanyol",
+        "goles_local": 4,
+        "goles_visitante": 1,
+        "resultado": "H",
+        "id": "401882440"
       }
     ],
     "UCL": [
@@ -3137,7 +3173,7 @@
   "estado": {
     "LIGAF": {
       "ok": true,
-      "partidos": 95,
+      "partidos": 99,
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.w.1/scoreboard?dates=2026&limit=500"
     },
     "UCL": {

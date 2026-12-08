@@ -1351,6 +1351,15 @@
         "goles_visitante": 6,
         "xg_local": 3.23,
         "xg_visitante": 1.86
+      },
+      "m_4ZGP6b": {
+        "fecha": "2026-12-07",
+        "local": "Sevilla",
+        "visitante": "Málaga",
+        "goles_local": 6,
+        "goles_visitante": 1,
+        "xg_local": 2.33,
+        "xg_visitante": 0.38
       }
     },
     "SP2": {
