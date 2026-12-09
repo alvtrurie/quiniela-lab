@@ -1360,6 +1360,15 @@
         "goles_visitante": 1,
         "xg_local": 2.33,
         "xg_visitante": 0.38
+      },
+      "m_19qggZ": {
+        "fecha": "2026-12-09",
+        "local": "Rayo Vallecano",
+        "visitante": "Athletic Club",
+        "goles_local": 0,
+        "goles_visitante": 5,
+        "xg_local": 0.81,
+        "xg_visitante": 1.92
       }
     },
     "SP2": {
@@ -3009,6 +3018,33 @@
         "goles_visitante": 1,
         "xg_local": 2.75,
         "xg_visitante": 1.21
+      },
+      "m_1kKDPB": {
+        "fecha": "2026-12-09",
+        "local": "Castellón",
+        "visitante": "Eibar",
+        "goles_local": 2,
+        "goles_visitante": 0,
+        "xg_local": 1.22,
+        "xg_visitante": 0.72
+      },
+      "m_4KOEvD": {
+        "fecha": "2026-12-09",
+        "local": "Granada",
+        "visitante": "Tenerife",
+        "goles_local": 0,
+        "goles_visitante": 2,
+        "xg_local": 1.09,
+        "xg_visitante": 1.35
+      },
+      "m_3oD42f": {
+        "fecha": "2026-12-09",
+        "local": "FC Andorra",
+        "visitante": "Mallorca",
+        "goles_local": 1,
+        "goles_visitante": 0,
+        "xg_local": 1.71,
+        "xg_visitante": 0.12
       }
     }
   }

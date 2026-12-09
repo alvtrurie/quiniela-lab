@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T19:30:11.134878+00:00",
+  "actualizado": "2026-12-09T22:25:17.050174+00:00",
   "fuente": "ESPN scoreboard, resultados públicos no oficiales",
   "competiciones": {
     "LIGAF": [
@@ -893,6 +893,42 @@
         "goles_visitante": 1,
         "resultado": "H",
         "id": "401882440"
+      },
+      {
+        "fecha": "2026-12-08",
+        "local": "Real Madrid",
+        "visitante": "Madrid CFF",
+        "goles_local": 8,
+        "goles_visitante": 0,
+        "resultado": "H",
+        "id": "401882438"
+      },
+      {
+        "fecha": "2026-12-09",
+        "local": "Deportivo",
+        "visitante": "Real Sociedad",
+        "goles_local": 2,
+        "goles_visitante": 2,
+        "resultado": "D",
+        "id": "401882442"
+      },
+      {
+        "fecha": "2026-12-09",
+        "local": "Eibar",
+        "visitante": "Dux Logroño",
+        "goles_local": 0,
+        "goles_visitante": 1,
+        "resultado": "A",
+        "id": "401882441"
+      },
+      {
+        "fecha": "2026-12-09",
+        "local": "Sevilla",
+        "visitante": "Granada",
+        "goles_local": 1,
+        "goles_visitante": 0,
+        "resultado": "H",
+        "id": "401882437"
       }
     ],
     "UCL": [
@@ -1705,6 +1741,168 @@
         "goles_visitante": 2,
         "resultado": "D",
         "id": "401915373"
+      },
+      {
+        "fecha": "2026-12-08",
+        "local": "Viking FK",
+        "visitante": "Feyenoord Rotterdam",
+        "goles_local": 3,
+        "goles_visitante": 2,
+        "resultado": "H",
+        "id": "401915290"
+      },
+      {
+        "fecha": "2026-12-08",
+        "local": "Villarreal",
+        "visitante": "Sabah FK",
+        "goles_local": 4,
+        "goles_visitante": 2,
+        "resultado": "H",
+        "id": "401915372"
+      },
+      {
+        "fecha": "2026-12-08",
+        "local": "AEK Athens",
+        "visitante": "Galatasaray",
+        "goles_local": 3,
+        "goles_visitante": 3,
+        "resultado": "D",
+        "id": "401915289"
+      },
+      {
+        "fecha": "2026-12-08",
+        "local": "AS Roma",
+        "visitante": "Sporting CP",
+        "goles_local": 0,
+        "goles_visitante": 0,
+        "resultado": "D",
+        "id": "401915288"
+      },
+      {
+        "fecha": "2026-12-08",
+        "local": "Aston Villa",
+        "visitante": "Paris Saint-Germain",
+        "goles_local": 1,
+        "goles_visitante": 1,
+        "resultado": "D",
+        "id": "401915286"
+      },
+      {
+        "fecha": "2026-12-08",
+        "local": "Barcelona",
+        "visitante": "Manchester City",
+        "goles_local": 2,
+        "goles_visitante": 1,
+        "resultado": "H",
+        "id": "401915285"
+      },
+      {
+        "fecha": "2026-12-08",
+        "local": "Bayern Munich",
+        "visitante": "Slavia Prague",
+        "goles_local": 3,
+        "goles_visitante": 5,
+        "resultado": "A",
+        "id": "401915284"
+      },
+      {
+        "fecha": "2026-12-08",
+        "local": "Manchester United",
+        "visitante": "RB Leipzig",
+        "goles_local": 1,
+        "goles_visitante": 1,
+        "resultado": "D",
+        "id": "401915371"
+      },
+      {
+        "fecha": "2026-12-08",
+        "local": "Napoli",
+        "visitante": "Club Brugge",
+        "goles_local": 2,
+        "goles_visitante": 1,
+        "resultado": "H",
+        "id": "401915287"
+      },
+      {
+        "fecha": "2026-12-09",
+        "local": "Real Betis",
+        "visitante": "Como",
+        "goles_local": 0,
+        "goles_visitante": 0,
+        "resultado": "D",
+        "id": "401915283"
+      },
+      {
+        "fecha": "2026-12-09",
+        "local": "Slovan Bratislava",
+        "visitante": "Shakhtar Donetsk",
+        "goles_local": 0,
+        "goles_visitante": 3,
+        "resultado": "A",
+        "id": "401915282"
+      },
+      {
+        "fecha": "2026-12-09",
+        "local": "Arsenal",
+        "visitante": "Real Madrid",
+        "goles_local": 2,
+        "goles_visitante": 4,
+        "resultado": "A",
+        "id": "401915367"
+      },
+      {
+        "fecha": "2026-12-09",
+        "local": "Borussia Dortmund",
+        "visitante": "Internazionale",
+        "goles_local": 2,
+        "goles_visitante": 1,
+        "resultado": "H",
+        "id": "401915368"
+      },
+      {
+        "fecha": "2026-12-09",
+        "local": "LASK Linz",
+        "visitante": "Fenerbahce",
+        "goles_local": 2,
+        "goles_visitante": 2,
+        "resultado": "D",
+        "id": "401915281"
+      },
+      {
+        "fecha": "2026-12-09",
+        "local": "Lens",
+        "visitante": "Bodo/Glimt",
+        "goles_local": 4,
+        "goles_visitante": 0,
+        "resultado": "H",
+        "id": "401915370"
+      },
+      {
+        "fecha": "2026-12-09",
+        "local": "Liverpool",
+        "visitante": "FC Porto",
+        "goles_local": 1,
+        "goles_visitante": 2,
+        "resultado": "A",
+        "id": "401915369"
+      },
+      {
+        "fecha": "2026-12-09",
+        "local": "PSV Eindhoven",
+        "visitante": "Atlético Madrid",
+        "goles_local": 1,
+        "goles_visitante": 1,
+        "resultado": "D",
+        "id": "401915366"
+      },
+      {
+        "fecha": "2026-12-09",
+        "local": "VfB Stuttgart",
+        "visitante": "Lille",
+        "goles_local": 0,
+        "goles_visitante": 1,
+        "resultado": "A",
+        "id": "401915365"
       }
     ],
     "UEL": [
@@ -3173,12 +3371,12 @@
   "estado": {
     "LIGAF": {
       "ok": true,
-      "partidos": 99,
+      "partidos": 103,
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.w.1/scoreboard?dates=2026&limit=500"
     },
     "UCL": {
       "ok": true,
-      "partidos": 90,
+      "partidos": 108,
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=2026&limit=500"
     },
     "UEL": {
