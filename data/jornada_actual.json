@@ -1,8 +1,8 @@
 {
-  "numero": 28,
+  "numero": 29,
   "temporada": "2026-2027",
-  "fecha_inicio": "2026-12-08",
-  "fecha_fin": "2026-12-10",
+  "fecha_inicio": "2026-12-12",
+  "fecha_fin": "2026-12-13",
   "estado": "verificada",
   "verificacion": "Composición y fechas extraídas de quinielafutbol",
   "fuentes": [
@@ -11,91 +11,91 @@
   "partidos": [
     {
       "posicion": 1,
-      "local": "Villarreal",
-      "visitante": "Sabah",
+      "local": "Levante",
+      "visitante": "Alavés",
       "liga": null
     },
     {
       "posicion": 2,
-      "local": "Manchester United",
-      "visitante": "Leipzig",
+      "local": "Villarreal",
+      "visitante": "Rayo Vallecano",
       "liga": null
     },
     {
       "posicion": 3,
-      "local": "Roma",
-      "visitante": "Sporting De Portugal",
+      "local": "Málaga",
+      "visitante": "Barcelona",
       "liga": null
     },
     {
       "posicion": 4,
-      "local": "Aston Villa",
-      "visitante": "PSG",
+      "local": "Betis",
+      "visitante": "Racing de Santander",
       "liga": null
     },
     {
       "posicion": 5,
-      "local": "Nápoles",
-      "visitante": "Brujas",
+      "local": "At. Madrid",
+      "visitante": "Valencia",
       "liga": null
     },
     {
       "posicion": 6,
-      "local": "Betis",
-      "visitante": "Como",
+      "local": "Deportivo",
+      "visitante": "Athletic Club",
       "liga": null
     },
     {
       "posicion": 7,
-      "local": "Borussia Dortmund",
-      "visitante": "Inter de Milán",
+      "local": "Real Sociedad",
+      "visitante": "Getafe",
       "liga": null
     },
     {
       "posicion": 8,
-      "local": "Psv",
-      "visitante": "At. Madrid",
+      "local": "Granada",
+      "visitante": "Girona",
       "liga": null
     },
     {
       "posicion": 9,
-      "local": "Liverpool",
-      "visitante": "Oporto",
+      "local": "Córdoba",
+      "visitante": "Castellón",
       "liga": null
     },
     {
       "posicion": 10,
-      "local": "Lens",
-      "visitante": "Bodo Glimt",
+      "local": "Mallorca",
+      "visitante": "Burgos",
       "liga": null
     },
     {
       "posicion": 11,
-      "local": "Arsenal",
-      "visitante": "Real Madrid",
+      "local": "Valencia (F)",
+      "visitante": "Barcelona (F)",
       "liga": null
     },
     {
       "posicion": 12,
-      "local": "Olympique",
-      "visitante": "Celta",
+      "local": "Alavés (F)",
+      "visitante": "Real Madrid (F)",
       "liga": null
     },
     {
       "posicion": 13,
-      "local": "Real Sociedad",
-      "visitante": "Sc Uniao Torreense",
+      "local": "Real Sociedad (F)",
+      "visitante": "At. Madrid (F)",
       "liga": null
     },
     {
       "posicion": 14,
-      "local": "Getafe",
-      "visitante": "Inter Club D Escaldes",
+      "local": "Espanyol (F)",
+      "visitante": "Sevilla (F)",
       "liga": null
     }
   ],
   "pleno": {
-    "local": "Barcelona",
-    "visitante": "Manchester City"
+    "local": "Real Madrid",
+    "visitante": "Osasuna"
   }
 }

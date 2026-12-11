@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-09T22:25:15.137840+00:00",
+  "actualizado": "2026-12-11T00:08:01.733511+00:00",
   "temporada": "2026-2027",
   "fuente": "football-data.co.uk",
   "competiciones": {
@@ -1211,6 +1211,14 @@
         "goles_local": "6",
         "goles_visitante": "1",
         "resultado": "H"
+      },
+      {
+        "fecha": "10/10/2026",
+        "local": "Vallecano",
+        "visitante": "Ath Bilbao",
+        "goles_local": "0",
+        "goles_visitante": "5",
+        "resultado": "A"
       }
     ],
     "SP2": [
@@ -2685,6 +2693,30 @@
         "goles_local": "4",
         "goles_visitante": "1",
         "resultado": "H"
+      },
+      {
+        "fecha": "09/12/2026",
+        "local": "Andorra",
+        "visitante": "Mallorca",
+        "goles_local": "1",
+        "goles_visitante": "0",
+        "resultado": "H"
+      },
+      {
+        "fecha": "09/12/2026",
+        "local": "Castellon",
+        "visitante": "Eibar",
+        "goles_local": "2",
+        "goles_visitante": "0",
+        "resultado": "H"
+      },
+      {
+        "fecha": "09/12/2026",
+        "local": "Granada",
+        "visitante": "Tenerife",
+        "goles_local": "0",
+        "goles_visitante": "2",
+        "resultado": "A"
       }
     ]
   }
