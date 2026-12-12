@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-11T00:08:12.192290+00:00",
+  "actualizado": "2026-12-12T00:29:09.337854+00:00",
   "modelo": "Poisson con xG PitchAPI cuando disponible y fallback de goles reales",
   "fuente": "football-data.co.uk",
   "competiciones": {
