@@ -1378,6 +1378,42 @@
         "goles_visitante": 0,
         "xg_local": 0.98,
         "xg_visitante": 0.52
+      },
+      "m_4DCoM4": {
+        "fecha": "2026-12-12",
+        "local": "Levante",
+        "visitante": "Deportivo Alavés",
+        "goles_local": 3,
+        "goles_visitante": 3,
+        "xg_local": 2.14,
+        "xg_visitante": 2.25
+      },
+      "m_03ixj1": {
+        "fecha": "2026-12-12",
+        "local": "Villarreal",
+        "visitante": "Rayo Vallecano",
+        "goles_local": 2,
+        "goles_visitante": 0,
+        "xg_local": 2.04,
+        "xg_visitante": 1.47
+      },
+      "m_4JNDaw": {
+        "fecha": "2026-12-12",
+        "local": "Málaga",
+        "visitante": "Barcelona",
+        "goles_local": 0,
+        "goles_visitante": 6,
+        "xg_local": 0.99,
+        "xg_visitante": 4.41
+      },
+      "m_4NxA4l": {
+        "fecha": "2026-12-12",
+        "local": "Real Betis",
+        "visitante": "Racing Santander",
+        "goles_local": 1,
+        "goles_visitante": 1,
+        "xg_local": 2.84,
+        "xg_visitante": 1.47
       }
     },
     "SP2": {
@@ -3063,6 +3099,42 @@
         "goles_visitante": 3,
         "xg_local": 1.58,
         "xg_visitante": 2.05
+      },
+      "m_2ZJX7Q": {
+        "fecha": "2026-12-12",
+        "local": "Leganés",
+        "visitante": "AD Ceuta FC",
+        "goles_local": 3,
+        "goles_visitante": 3,
+        "xg_local": 0.9,
+        "xg_visitante": 1.07
+      },
+      "m_3chH6O": {
+        "fecha": "2026-12-12",
+        "local": "Cádiz",
+        "visitante": "Sabadell",
+        "goles_local": 2,
+        "goles_visitante": 2,
+        "xg_local": 1.98,
+        "xg_visitante": 0.73
+      },
+      "m_1b69n3": {
+        "fecha": "2026-12-12",
+        "local": "Real Oviedo",
+        "visitante": "Real Sociedad B",
+        "goles_local": 2,
+        "goles_visitante": 1,
+        "xg_local": 2.76,
+        "xg_visitante": 1.15
+      },
+      "m_0jYSZF": {
+        "fecha": "2026-12-12",
+        "local": "Las Palmas",
+        "visitante": "Celta Fortuna",
+        "goles_local": 1,
+        "goles_visitante": 1,
+        "xg_local": 1.75,
+        "xg_visitante": 1.94
       }
     }
   }
