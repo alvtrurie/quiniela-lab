@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-12T23:05:14.531560+00:00",
+  "actualizado": "2026-12-13T22:50:03.528148+00:00",
   "modelo": "Poisson con xG PitchAPI cuando disponible y fallback de goles reales",
   "fuente": "football-data.co.uk",
   "competiciones": {
@@ -11800,65 +11800,65 @@
         "local": "Alavés",
         "visitante": "Athletic Club",
         "probabilidades": {
-          "1": 41.62,
-          "X": 24.03,
-          "2": 34.35
+          "1": 37.03,
+          "X": 24.38,
+          "2": 38.59
         },
-        "recomendado": "1",
+        "recomendado": "2",
         "goles_esperados": {
-          "local": 1.6,
-          "visitante": 1.44
+          "local": 1.47,
+          "visitante": 1.51
         }
       },
       {
         "local": "Alavés",
         "visitante": "Atlético Madrid",
         "probabilidades": {
-          "1": 31.99,
-          "X": 21.67,
-          "2": 46.34
+          "1": 31.72,
+          "X": 22.62,
+          "2": 45.66
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 1.61,
-          "visitante": 1.97
+          "local": 1.5,
+          "visitante": 1.83
         }
       },
       {
         "local": "Alavés",
         "visitante": "Barcelona",
         "probabilidades": {
-          "1": 11.1,
-          "X": 16.0,
-          "2": 72.91
+          "1": 10.9,
+          "X": 15.82,
+          "2": 73.27
         },
         "recomendado": "2",
         "goles_esperados": {
           "local": 0.89,
-          "visitante": 2.53
+          "visitante": 2.55
         }
       },
       {
         "local": "Alavés",
         "visitante": "Deportivo",
         "probabilidades": {
-          "1": 28.12,
-          "X": 23.94,
-          "2": 47.94
+          "1": 28.26,
+          "X": 23.45,
+          "2": 48.28
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 1.24,
-          "visitante": 1.69
+          "local": 1.29,
+          "visitante": 1.75
         }
       },
       {
         "local": "Alavés",
         "visitante": "Dux Logroño",
         "probabilidades": {
-          "1": 29.9,
-          "X": 25.17,
-          "2": 44.93
+          "1": 29.8,
+          "X": 25.13,
+          "2": 45.06
         },
         "recomendado": "2",
         "goles_esperados": {
@@ -11870,23 +11870,23 @@
         "local": "Alavés",
         "visitante": "Eibar",
         "probabilidades": {
-          "1": 33.83,
-          "X": 29.11,
-          "2": 37.06
+          "1": 32.99,
+          "X": 30.87,
+          "2": 36.14
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 1.07,
-          "visitante": 1.13
+          "local": 0.97,
+          "visitante": 1.03
         }
       },
       {
         "local": "Alavés",
         "visitante": "Espanyol",
         "probabilidades": {
-          "1": 40.83,
-          "X": 25.27,
-          "2": 33.9
+          "1": 40.86,
+          "X": 25.23,
+          "2": 33.91
         },
         "recomendado": "1",
         "goles_esperados": {
@@ -11898,27 +11898,27 @@
         "local": "Alavés",
         "visitante": "FC Badalona",
         "probabilidades": {
-          "1": 34.82,
-          "X": 22.98,
-          "2": 42.2
+          "1": 34.79,
+          "X": 22.92,
+          "2": 42.29
         },
         "recomendado": "2",
         "goles_esperados": {
           "local": 1.56,
-          "visitante": 1.73
+          "visitante": 1.74
         }
       },
       {
         "local": "Alavés",
         "visitante": "Granada",
         "probabilidades": {
-          "1": 41.09,
-          "X": 27.14,
-          "2": 31.77
+          "1": 41.13,
+          "X": 27.12,
+          "2": 31.75
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 1.32,
+          "local": 1.33,
           "visitante": 1.13
         }
       },
@@ -11926,13 +11926,13 @@
         "local": "Alavés",
         "visitante": "Madrid CFF",
         "probabilidades": {
-          "1": 55.73,
-          "X": 19.25,
-          "2": 25.02
+          "1": 55.89,
+          "X": 19.16,
+          "2": 24.94
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 2.41,
+          "local": 2.43,
           "visitante": 1.6
         }
       },
@@ -11940,23 +11940,23 @@
         "local": "Alavés",
         "visitante": "Real Madrid",
         "probabilidades": {
-          "1": 26.41,
-          "X": 19.19,
-          "2": 54.4
+          "1": 26.3,
+          "X": 19.1,
+          "2": 54.6
         },
         "recomendado": "2",
         "goles_esperados": {
           "local": 1.69,
-          "visitante": 2.44
+          "visitante": 2.45
         }
       },
       {
         "local": "Alavés",
         "visitante": "Real Sociedad",
         "probabilidades": {
-          "1": 29.9,
-          "X": 25.17,
-          "2": 44.93
+          "1": 29.8,
+          "X": 25.13,
+          "2": 45.06
         },
         "recomendado": "2",
         "goles_esperados": {
@@ -11968,41 +11968,41 @@
         "local": "Alavés",
         "visitante": "Sevilla",
         "probabilidades": {
-          "1": 29.31,
-          "X": 27.65,
-          "2": 43.04
+          "1": 32.7,
+          "X": 28.24,
+          "2": 39.06
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 1.03,
-          "visitante": 1.32
+          "local": 1.09,
+          "visitante": 1.22
         }
       },
       {
         "local": "Alavés",
         "visitante": "Tenerife",
         "probabilidades": {
-          "1": 31.91,
-          "X": 22.93,
-          "2": 45.16
+          "1": 31.85,
+          "X": 22.87,
+          "2": 45.29
         },
         "recomendado": "2",
         "goles_esperados": {
           "local": 1.47,
-          "visitante": 1.78
+          "visitante": 1.79
         }
       },
       {
         "local": "Alavés",
         "visitante": "Valencia",
         "probabilidades": {
-          "1": 50.48,
-          "X": 24.08,
-          "2": 25.44
+          "1": 50.62,
+          "X": 24.01,
+          "2": 25.37
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 1.69,
+          "local": 1.7,
           "visitante": 1.13
         }
       },
@@ -12010,9 +12010,9 @@
         "local": "Athletic Club",
         "visitante": "Alavés",
         "probabilidades": {
-          "1": 56.29,
-          "X": 24.0,
-          "2": 19.71
+          "1": 56.48,
+          "X": 23.93,
+          "2": 19.59
         },
         "recomendado": "1",
         "goles_esperados": {
@@ -12024,51 +12024,51 @@
         "local": "Athletic Club",
         "visitante": "Atlético Madrid",
         "probabilidades": {
-          "1": 45.84,
-          "X": 22.15,
-          "2": 32.01
+          "1": 45.12,
+          "X": 23.13,
+          "2": 31.75
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 1.89,
-          "visitante": 1.56
+          "local": 1.76,
+          "visitante": 1.44
         }
       },
       {
         "local": "Athletic Club",
         "visitante": "Barcelona",
         "probabilidades": {
-          "1": 19.21,
-          "X": 21.29,
-          "2": 59.5
+          "1": 19.04,
+          "X": 21.19,
+          "2": 59.78
         },
         "recomendado": "2",
         "goles_esperados": {
           "local": 1.04,
-          "visitante": 2.0
+          "visitante": 2.01
         }
       },
       {
         "local": "Athletic Club",
         "visitante": "Deportivo",
         "probabilidades": {
-          "1": 40.08,
-          "X": 25.25,
+          "1": 40.59,
+          "X": 24.75,
           "2": 34.66
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 1.46,
-          "visitante": 1.34
+          "local": 1.51,
+          "visitante": 1.38
         }
       },
       {
         "local": "Athletic Club",
         "visitante": "Dux Logroño",
         "probabilidades": {
-          "1": 41.66,
-          "X": 26.04,
-          "2": 32.3
+          "1": 41.67,
+          "X": 26.02,
+          "2": 32.31
         },
         "recomendado": "1",
         "goles_esperados": {
@@ -12080,27 +12080,27 @@
         "local": "Athletic Club",
         "visitante": "Eibar",
         "probabilidades": {
-          "1": 44.59,
-          "X": 28.91,
-          "2": 26.5
+          "1": 43.21,
+          "X": 30.75,
+          "2": 26.04
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 1.25,
-          "visitante": 0.9
+          "local": 1.14,
+          "visitante": 0.81
         }
       },
       {
         "local": "Athletic Club",
         "visitante": "Espanyol",
         "probabilidades": {
-          "1": 53.37,
-          "X": 23.81,
-          "2": 22.82
+          "1": 53.54,
+          "X": 23.73,
+          "2": 22.73
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 1.72,
+          "local": 1.73,
           "visitante": 1.04
         }
       },
@@ -12108,13 +12108,13 @@
         "local": "Athletic Club",
         "visitante": "FC Badalona",
         "probabilidades": {
-          "1": 48.28,
-          "X": 22.82,
-          "2": 28.9
+          "1": 48.41,
+          "X": 22.75,
+          "2": 28.84
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 1.83,
+          "local": 1.84,
           "visitante": 1.37
         }
       },
@@ -12122,13 +12122,13 @@
         "local": "Athletic Club",
         "visitante": "Granada",
         "probabilidades": {
-          "1": 52.81,
-          "X": 25.53,
-          "2": 21.65
+          "1": 52.97,
+          "X": 25.48,
+          "2": 21.55
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 1.55,
+          "local": 1.56,
           "visitante": 0.89
         }
       },
@@ -12136,37 +12136,37 @@
         "local": "Athletic Club",
         "visitante": "Madrid CFF",
         "probabilidades": {
-          "1": 69.87,
-          "X": 15.64,
-          "2": 14.48
+          "1": 70.17,
+          "X": 15.5,
+          "2": 14.32
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 2.83,
-          "visitante": 1.26
+          "local": 2.85,
+          "visitante": 1.27
         }
       },
       {
         "local": "Athletic Club",
         "visitante": "Real Madrid",
         "probabilidades": {
-          "1": 40.54,
-          "X": 20.97,
-          "2": 38.49
+          "1": 40.6,
+          "X": 20.91,
+          "2": 38.5
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 1.98,
-          "visitante": 1.93
+          "local": 1.99,
+          "visitante": 1.94
         }
       },
       {
         "local": "Athletic Club",
         "visitante": "Real Sociedad",
         "probabilidades": {
-          "1": 41.66,
-          "X": 26.04,
-          "2": 32.3
+          "1": 41.67,
+          "X": 26.02,
+          "2": 32.31
         },
         "recomendado": "1",
         "goles_esperados": {
@@ -12178,27 +12178,27 @@
         "local": "Athletic Club",
         "visitante": "Sevilla",
         "probabilidades": {
-          "1": 40.03,
-          "X": 28.56,
-          "2": 31.41
+          "1": 43.76,
+          "X": 28.33,
+          "2": 27.91
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 1.21,
-          "visitante": 1.04
+          "local": 1.28,
+          "visitante": 0.96
         }
       },
       {
         "local": "Athletic Club",
         "visitante": "Tenerife",
         "probabilidades": {
-          "1": 45.05,
-          "X": 23.4,
-          "2": 31.55
+          "1": 45.13,
+          "X": 23.35,
+          "2": 31.52
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 1.72,
+          "local": 1.73,
           "visitante": 1.41
         }
       },
@@ -12206,13 +12206,13 @@
         "local": "Athletic Club",
         "visitante": "Valencia",
         "probabilidades": {
-          "1": 62.8,
-          "X": 21.01,
-          "2": 16.19
+          "1": 63.07,
+          "X": 20.88,
+          "2": 16.05
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 1.98,
+          "local": 2.0,
           "visitante": 0.89
         }
       },
@@ -12220,65 +12220,65 @@
         "local": "Atlético Madrid",
         "visitante": "Alavés",
         "probabilidades": {
-          "1": 74.73,
-          "X": 18.02,
-          "2": 7.25
+          "1": 75.04,
+          "X": 17.87,
+          "2": 7.1
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 2.03,
-          "visitante": 0.46
+          "local": 2.04,
+          "visitante": 0.45
         }
       },
       {
         "local": "Atlético Madrid",
         "visitante": "Athletic Club",
         "probabilidades": {
-          "1": 75.46,
-          "X": 16.5,
-          "2": 8.04
+          "1": 71.83,
+          "X": 18.56,
+          "2": 9.62
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 2.25,
-          "visitante": 0.58
+          "local": 2.08,
+          "visitante": 0.61
         }
       },
       {
         "local": "Atlético Madrid",
         "visitante": "Barcelona",
         "probabilidades": {
-          "1": 41.41,
-          "X": 28.29,
-          "2": 30.3
+          "1": 41.49,
+          "X": 28.33,
+          "2": 30.17
         },
         "recomendado": "1",
         "goles_esperados": {
           "local": 1.25,
-          "visitante": 1.03
+          "visitante": 1.02
         }
       },
       {
         "local": "Atlético Madrid",
         "visitante": "Deportivo",
         "probabilidades": {
-          "1": 62.85,
-          "X": 22.91,
-          "2": 14.24
+          "1": 64.01,
+          "X": 22.13,
+          "2": 13.86
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 1.75,
-          "visitante": 0.69
+          "local": 1.81,
+          "visitante": 0.7
         }
       },
       {
         "local": "Atlético Madrid",
         "visitante": "Dux Logroño",
         "probabilidades": {
-          "1": 63.42,
-          "X": 23.29,
-          "2": 13.28
+          "1": 63.67,
+          "X": 23.22,
+          "2": 13.11
         },
         "recomendado": "1",
         "goles_esperados": {
@@ -12290,27 +12290,27 @@
         "local": "Atlético Madrid",
         "visitante": "Eibar",
         "probabilidades": {
-          "1": 63.28,
-          "X": 25.58,
-          "2": 11.14
+          "1": 61.02,
+          "X": 27.87,
+          "2": 11.12
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 1.5,
-          "visitante": 0.46
+          "local": 1.36,
+          "visitante": 0.41
         }
       },
       {
         "local": "Atlético Madrid",
         "visitante": "Espanyol",
         "probabilidades": {
-          "1": 73.41,
-          "X": 18.19,
-          "2": 8.4
+          "1": 73.75,
+          "X": 18.02,
+          "2": 8.23
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 2.07,
+          "local": 2.08,
           "visitante": 0.53
         }
       },
@@ -12318,13 +12318,13 @@
         "local": "Atlético Madrid",
         "visitante": "FC Badalona",
         "probabilidades": {
-          "1": 71.44,
-          "X": 17.99,
-          "2": 10.57
+          "1": 71.82,
+          "X": 17.81,
+          "2": 10.37
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 2.19,
+          "local": 2.2,
           "visitante": 0.7
         }
       },
@@ -12332,51 +12332,51 @@
         "local": "Atlético Madrid",
         "visitante": "Granada",
         "probabilidades": {
-          "1": 71.51,
-          "X": 20.18,
-          "2": 8.31
+          "1": 71.82,
+          "X": 20.03,
+          "2": 8.15
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 1.86,
-          "visitante": 0.46
+          "local": 1.87,
+          "visitante": 0.45
         }
       },
       {
         "local": "Atlético Madrid",
         "visitante": "Madrid CFF",
         "probabilidades": {
-          "1": 87.77,
-          "X": 8.38,
-          "2": 3.85
+          "1": 88.11,
+          "X": 8.18,
+          "2": 3.71
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 3.39,
-          "visitante": 0.65
+          "local": 3.42,
+          "visitante": 0.64
         }
       },
       {
         "local": "Atlético Madrid",
         "visitante": "Real Madrid",
         "probabilidades": {
-          "1": 68.04,
-          "X": 17.84,
-          "2": 14.12
+          "1": 68.44,
+          "X": 17.68,
+          "2": 13.88
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 2.37,
-          "visitante": 0.99
+          "local": 2.39,
+          "visitante": 0.98
         }
       },
       {
         "local": "Atlético Madrid",
         "visitante": "Real Sociedad",
         "probabilidades": {
-          "1": 63.42,
-          "X": 23.29,
-          "2": 13.28
+          "1": 63.67,
+          "X": 23.22,
+          "2": 13.11
         },
         "recomendado": "1",
         "goles_esperados": {
@@ -12388,27 +12388,27 @@
         "local": "Atlético Madrid",
         "visitante": "Sevilla",
         "probabilidades": {
-          "1": 59.89,
-          "X": 26.56,
-          "2": 13.55
+          "1": 63.29,
+          "X": 25.14,
+          "2": 11.56
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 1.46,
-          "visitante": 0.53
+          "local": 1.54,
+          "visitante": 0.49
         }
       },
       {
         "local": "Atlético Madrid",
         "visitante": "Tenerife",
         "probabilidades": {
-          "1": 68.64,
-          "X": 19.4,
-          "2": 11.97
+          "1": 68.98,
+          "X": 19.25,
+          "2": 11.77
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 2.07,
+          "local": 2.08,
           "visitante": 0.72
         }
       },
@@ -12416,83 +12416,83 @@
         "local": "Atlético Madrid",
         "visitante": "Valencia",
         "probabilidades": {
-          "1": 80.29,
-          "X": 14.24,
-          "2": 5.47
+          "1": 80.65,
+          "X": 14.03,
+          "2": 5.32
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 2.38,
-          "visitante": 0.46
+          "local": 2.39,
+          "visitante": 0.45
         }
       },
       {
         "local": "Barcelona",
         "visitante": "Alavés",
         "probabilidades": {
-          "1": 88.78,
-          "X": 7.7,
-          "2": 3.52
+          "1": 89.06,
+          "X": 7.53,
+          "2": 3.41
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 3.53,
-          "visitante": 0.66
+          "local": 3.56,
+          "visitante": 0.65
         }
       },
       {
         "local": "Barcelona",
         "visitante": "Athletic Club",
         "probabilidades": {
-          "1": 89.18,
-          "X": 7.05,
-          "2": 3.77
+          "1": 86.39,
+          "X": 8.63,
+          "2": 4.98
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 3.92,
-          "visitante": 0.84
+          "local": 3.63,
+          "visitante": 0.87
         }
       },
       {
         "local": "Barcelona",
         "visitante": "Atlético Madrid",
         "probabilidades": {
-          "1": 85.21,
-          "X": 8.67,
-          "2": 6.12
+          "1": 84.1,
+          "X": 9.46,
+          "2": 6.44
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 3.95,
-          "visitante": 1.15
+          "local": 3.68,
+          "visitante": 1.06
         }
       },
       {
         "local": "Barcelona",
         "visitante": "Deportivo",
         "probabilidades": {
-          "1": 78.27,
-          "X": 12.78,
-          "2": 8.95
+          "1": 79.4,
+          "X": 12.09,
+          "2": 8.52
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 3.04,
-          "visitante": 0.98
+          "local": 3.17,
+          "visitante": 1.01
         }
       },
       {
         "local": "Barcelona",
         "visitante": "Dux Logroño",
         "probabilidades": {
-          "1": 78.91,
-          "X": 12.78,
-          "2": 8.31
+          "1": 79.18,
+          "X": 12.64,
+          "2": 8.17
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 2.95,
+          "local": 2.97,
           "visitante": 0.89
         }
       },
@@ -12500,41 +12500,41 @@
         "local": "Barcelona",
         "visitante": "Eibar",
         "probabilidades": {
-          "1": 79.16,
-          "X": 13.74,
-          "2": 7.1
+          "1": 77.24,
+          "X": 15.31,
+          "2": 7.45
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 2.61,
-          "visitante": 0.66
+          "local": 2.38,
+          "visitante": 0.59
         }
       },
       {
         "local": "Barcelona",
         "visitante": "Espanyol",
         "probabilidades": {
-          "1": 87.68,
-          "X": 8.12,
-          "2": 4.2
+          "1": 87.99,
+          "X": 7.94,
+          "2": 4.08
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 3.59,
-          "visitante": 0.77
+          "local": 3.63,
+          "visitante": 0.76
         }
       },
       {
         "local": "Barcelona",
         "visitante": "FC Badalona",
         "probabilidades": {
-          "1": 85.97,
-          "X": 8.56,
-          "2": 5.48
+          "1": 86.31,
+          "X": 8.36,
+          "2": 5.33
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 3.81,
+          "local": 3.85,
           "visitante": 1.01
         }
       },
@@ -12542,21 +12542,21 @@
         "local": "Barcelona",
         "visitante": "Granada",
         "probabilidades": {
-          "1": 86.31,
-          "X": 9.29,
-          "2": 4.4
+          "1": 86.61,
+          "X": 9.11,
+          "2": 4.28
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 3.24,
-          "visitante": 0.66
+          "local": 3.27,
+          "visitante": 0.65
         }
       },
       {
         "local": "Barcelona",
         "visitante": "Madrid CFF",
         "probabilidades": {
-          "1": 93.94,
+          "1": 93.95,
           "X": 3.99,
           "2": 2.07
         },
@@ -12570,13 +12570,13 @@
         "local": "Barcelona",
         "visitante": "Real Madrid",
         "probabilidades": {
-          "1": 82.97,
-          "X": 9.26,
-          "2": 7.77
+          "1": 83.34,
+          "X": 9.08,
+          "2": 7.59
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 4.12,
+          "local": 4.17,
           "visitante": 1.42
         }
       },
@@ -12584,13 +12584,13 @@
         "local": "Barcelona",
         "visitante": "Real Sociedad",
         "probabilidades": {
-          "1": 78.91,
-          "X": 12.78,
-          "2": 8.31
+          "1": 79.18,
+          "X": 12.64,
+          "2": 8.17
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 2.95,
+          "local": 2.97,
           "visitante": 0.89
         }
       },
@@ -12598,27 +12598,27 @@
         "local": "Barcelona",
         "visitante": "Sevilla",
         "probabilidades": {
-          "1": 75.66,
-          "X": 15.2,
-          "2": 9.14
+          "1": 79.13,
+          "X": 13.52,
+          "2": 7.35
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 2.53,
-          "visitante": 0.77
+          "local": 2.68,
+          "visitante": 0.7
         }
       },
       {
         "local": "Barcelona",
         "visitante": "Tenerife",
         "probabilidades": {
-          "1": 83.57,
-          "X": 9.79,
-          "2": 6.63
+          "1": 83.91,
+          "X": 9.62,
+          "2": 6.48
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 3.59,
+          "local": 3.63,
           "visitante": 1.04
         }
       },
@@ -12626,23 +12626,23 @@
         "local": "Barcelona",
         "visitante": "Valencia",
         "probabilidades": {
-          "1": 92.6,
-          "X": 5.19,
-          "2": 2.21
+          "1": 92.86,
+          "X": 5.02,
+          "2": 2.12
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 4.13,
-          "visitante": 0.66
+          "local": 4.18,
+          "visitante": 0.65
         }
       },
       {
         "local": "Deportivo",
         "visitante": "Alavés",
         "probabilidades": {
-          "1": 38.96,
+          "1": 38.97,
           "X": 28.86,
-          "2": 32.18
+          "2": 32.17
         },
         "recomendado": "1",
         "goles_esperados": {
@@ -12654,55 +12654,55 @@
         "local": "Deportivo",
         "visitante": "Athletic Club",
         "probabilidades": {
-          "1": 36.5,
-          "X": 26.19,
-          "2": 37.31
+          "1": 32.37,
+          "X": 26.28,
+          "2": 41.35
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 1.31,
-          "visitante": 1.33
+          "local": 1.2,
+          "visitante": 1.39
         }
       },
       {
         "local": "Deportivo",
         "visitante": "Atlético Madrid",
         "probabilidades": {
-          "1": 27.85,
-          "X": 22.93,
-          "2": 49.21
+          "1": 27.63,
+          "X": 24.0,
+          "2": 48.37
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 1.32,
-          "visitante": 1.82
+          "local": 1.22,
+          "visitante": 1.69
         }
       },
       {
         "local": "Deportivo",
         "visitante": "Barcelona",
         "probabilidades": {
-          "1": 9.88,
-          "X": 16.71,
-          "2": 73.41
+          "1": 9.69,
+          "X": 16.52,
+          "2": 73.78
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 0.73,
-          "visitante": 2.33
+          "local": 0.72,
+          "visitante": 2.35
         }
       },
       {
         "local": "Deportivo",
         "visitante": "Dux Logroño",
         "probabilidades": {
-          "1": 26.18,
-          "X": 26.82,
-          "2": 47.01
+          "1": 26.05,
+          "X": 26.78,
+          "2": 47.17
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 0.99,
+          "local": 0.98,
           "visitante": 1.42
         }
       },
@@ -12710,23 +12710,23 @@
         "local": "Deportivo",
         "visitante": "Eibar",
         "probabilidades": {
-          "1": 29.65,
-          "X": 31.48,
-          "2": 38.87
+          "1": 28.85,
+          "X": 33.44,
+          "2": 37.71
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 0.87,
-          "visitante": 1.05
+          "local": 0.79,
+          "visitante": 0.95
         }
       },
       {
         "local": "Deportivo",
         "visitante": "Espanyol",
         "probabilidades": {
-          "1": 35.83,
-          "X": 27.56,
-          "2": 36.6
+          "1": 35.81,
+          "X": 27.53,
+          "2": 36.66
         },
         "recomendado": "2",
         "goles_esperados": {
@@ -12738,23 +12738,23 @@
         "local": "Deportivo",
         "visitante": "FC Badalona",
         "probabilidades": {
-          "1": 30.4,
-          "X": 24.56,
-          "2": 45.04
+          "1": 30.33,
+          "X": 24.49,
+          "2": 45.19
         },
         "recomendado": "2",
         "goles_esperados": {
           "local": 1.27,
-          "visitante": 1.6
+          "visitante": 1.61
         }
       },
       {
         "local": "Deportivo",
         "visitante": "Granada",
         "probabilidades": {
-          "1": 36.1,
-          "X": 29.74,
-          "2": 34.16
+          "1": 36.09,
+          "X": 29.73,
+          "2": 34.18
         },
         "recomendado": "1",
         "goles_esperados": {
@@ -12766,41 +12766,41 @@
         "local": "Deportivo",
         "visitante": "Madrid CFF",
         "probabilidades": {
-          "1": 49.21,
-          "X": 21.83,
-          "2": 28.96
+          "1": 49.29,
+          "X": 21.77,
+          "2": 28.94
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 1.97,
-          "visitante": 1.47
+          "local": 1.98,
+          "visitante": 1.48
         }
       },
       {
         "local": "Deportivo",
         "visitante": "Real Madrid",
         "probabilidades": {
-          "1": 22.88,
-          "X": 19.98,
-          "2": 57.15
+          "1": 22.73,
+          "X": 19.87,
+          "2": 57.39
         },
         "recomendado": "2",
         "goles_esperados": {
           "local": 1.38,
-          "visitante": 2.25
+          "visitante": 2.26
         }
       },
       {
         "local": "Deportivo",
         "visitante": "Real Sociedad",
         "probabilidades": {
-          "1": 26.18,
-          "X": 26.82,
-          "2": 47.01
+          "1": 26.05,
+          "X": 26.78,
+          "2": 47.17
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 0.99,
+          "local": 0.98,
           "visitante": 1.42
         }
       },
@@ -12808,23 +12808,23 @@
         "local": "Deportivo",
         "visitante": "Sevilla",
         "probabilidades": {
-          "1": 25.68,
-          "X": 29.6,
-          "2": 44.72
+          "1": 28.62,
+          "X": 30.44,
+          "2": 40.95
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 0.84,
-          "visitante": 1.22
+          "local": 0.89,
+          "visitante": 1.12
         }
       },
       {
         "local": "Deportivo",
         "visitante": "Tenerife",
         "probabilidades": {
-          "1": 27.86,
-          "X": 24.36,
-          "2": 47.79
+          "1": 27.75,
+          "X": 24.29,
+          "2": 47.96
         },
         "recomendado": "2",
         "goles_esperados": {
@@ -12836,9 +12836,9 @@
         "local": "Deportivo",
         "visitante": "Valencia",
         "probabilidades": {
-          "1": 44.6,
-          "X": 27.03,
-          "2": 28.38
+          "1": 44.67,
+          "X": 26.98,
+          "2": 28.35
         },
         "recomendado": "1",
         "goles_esperados": {
@@ -12850,223 +12850,223 @@
         "local": "Dux Logroño",
         "visitante": "Alavés",
         "probabilidades": {
-          "1": 49.22,
-          "X": 25.69,
-          "2": 25.1
+          "1": 49.54,
+          "X": 25.24,
+          "2": 25.22
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 1.53,
-          "visitante": 1.01
+          "local": 1.57,
+          "visitante": 1.04
         }
       },
       {
         "local": "Dux Logroño",
         "visitante": "Athletic Club",
         "probabilidades": {
-          "1": 47.05,
-          "X": 23.84,
-          "2": 29.11
+          "1": 42.42,
+          "X": 24.2,
+          "2": 33.38
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 1.7,
-          "visitante": 1.29
+          "local": 1.6,
+          "visitante": 1.39
         }
       },
       {
         "local": "Dux Logroño",
         "visitante": "Atlético Madrid",
         "probabilidades": {
-          "1": 37.66,
-          "X": 22.38,
-          "2": 39.96
+          "1": 37.13,
+          "X": 22.97,
+          "2": 39.89
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 1.71,
-          "visitante": 1.76
+          "local": 1.62,
+          "visitante": 1.69
         }
       },
       {
         "local": "Dux Logroño",
         "visitante": "Barcelona",
         "probabilidades": {
-          "1": 14.26,
-          "X": 18.55,
-          "2": 67.19
+          "1": 13.82,
+          "X": 17.88,
+          "2": 68.3
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 0.94,
-          "visitante": 2.26
+          "local": 0.96,
+          "visitante": 2.35
         }
       },
       {
         "local": "Dux Logroño",
         "visitante": "Deportivo",
         "probabilidades": {
-          "1": 32.97,
-          "X": 24.99,
-          "2": 42.04
+          "1": 33.19,
+          "X": 24.09,
+          "2": 42.72
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 1.31,
-          "visitante": 1.51
+          "local": 1.4,
+          "visitante": 1.61
         }
       },
       {
         "local": "Dux Logroño",
         "visitante": "Eibar",
         "probabilidades": {
-          "1": 38.19,
-          "X": 29.52,
-          "2": 32.29
+          "1": 37.24,
+          "X": 30.81,
+          "2": 31.95
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 1.13,
-          "visitante": 1.01
+          "local": 1.05,
+          "visitante": 0.95
         }
       },
       {
         "local": "Dux Logroño",
         "visitante": "Espanyol",
         "probabilidades": {
-          "1": 45.99,
-          "X": 25.12,
-          "2": 28.89
+          "1": 46.2,
+          "X": 24.68,
+          "2": 29.11
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 1.55,
-          "visitante": 1.18
+          "local": 1.6,
+          "visitante": 1.22
         }
       },
       {
         "local": "Dux Logroño",
         "visitante": "FC Badalona",
         "probabilidades": {
-          "1": 40.35,
-          "X": 23.41,
-          "2": 36.24
+          "1": 40.36,
+          "X": 22.99,
+          "2": 36.65
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 1.65,
-          "visitante": 1.55
+          "local": 1.7,
+          "visitante": 1.61
         }
       },
       {
         "local": "Dux Logroño",
         "visitante": "Granada",
         "probabilidades": {
-          "1": 45.89,
-          "X": 26.93,
-          "2": 27.18
+          "1": 46.15,
+          "X": 26.46,
+          "2": 27.38
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 1.4,
-          "visitante": 1.01
+          "local": 1.44,
+          "visitante": 1.04
         }
       },
       {
         "local": "Dux Logroño",
         "visitante": "Madrid CFF",
         "probabilidades": {
-          "1": 61.76,
-          "X": 18.08,
-          "2": 20.16
+          "1": 62.2,
+          "X": 17.69,
+          "2": 20.11
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 2.55,
-          "visitante": 1.43
+          "local": 2.63,
+          "visitante": 1.48
         }
       },
       {
         "local": "Dux Logroño",
         "visitante": "Real Madrid",
         "probabilidades": {
-          "1": 32.13,
-          "X": 20.45,
-          "2": 47.42
+          "1": 31.89,
+          "X": 20.03,
+          "2": 48.08
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 1.78,
-          "visitante": 2.18
+          "local": 1.84,
+          "visitante": 2.26
         }
       },
       {
         "local": "Dux Logroño",
         "visitante": "Real Sociedad",
         "probabilidades": {
-          "1": 34.68,
-          "X": 26.03,
-          "2": 39.29
+          "1": 34.6,
+          "X": 25.58,
+          "2": 39.82
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 1.28,
-          "visitante": 1.38
+          "local": 1.31,
+          "visitante": 1.42
         }
       },
       {
         "local": "Dux Logroño",
         "visitante": "Sevilla",
         "probabilidades": {
-          "1": 33.65,
-          "X": 28.53,
-          "2": 37.82
+          "1": 37.26,
+          "X": 28.31,
+          "2": 34.43
         },
-        "recomendado": "2",
+        "recomendado": "1",
         "goles_esperados": {
-          "local": 1.09,
-          "visitante": 1.18
+          "local": 1.18,
+          "visitante": 1.12
         }
       },
       {
         "local": "Dux Logroño",
         "visitante": "Tenerife",
         "probabilidades": {
-          "1": 37.28,
-          "X": 23.63,
-          "2": 39.09
+          "1": 37.22,
+          "X": 23.2,
+          "2": 39.58
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 1.55,
-          "visitante": 1.6
+          "local": 1.6,
+          "visitante": 1.65
         }
       },
       {
         "local": "Dux Logroño",
         "visitante": "Valencia",
         "probabilidades": {
-          "1": 55.6,
-          "X": 23.19,
-          "2": 21.22
+          "1": 56.05,
+          "X": 22.71,
+          "2": 21.24
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 1.79,
-          "visitante": 1.01
+          "local": 1.84,
+          "visitante": 1.04
         }
       },
       {
         "local": "Eibar",
         "visitante": "Alavés",
         "probabilidades": {
-          "1": 39.63,
-          "X": 26.68,
-          "2": 33.69
+          "1": 39.67,
+          "X": 26.66,
+          "2": 33.67
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 1.33,
+          "local": 1.34,
           "visitante": 1.21
         }
       },
@@ -13074,79 +13074,79 @@
         "local": "Eibar",
         "visitante": "Athletic Club",
         "probabilidades": {
-          "1": 36.69,
-          "X": 24.23,
-          "2": 39.08
+          "1": 32.32,
+          "X": 24.22,
+          "2": 43.46
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 1.48,
-          "visitante": 1.53
+          "local": 1.36,
+          "visitante": 1.61
         }
       },
       {
         "local": "Eibar",
         "visitante": "Atlético Madrid",
         "probabilidades": {
-          "1": 27.23,
-          "X": 21.0,
-          "2": 51.76
+          "1": 27.12,
+          "X": 21.96,
+          "2": 50.92
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 1.49,
-          "visitante": 2.1
+          "local": 1.38,
+          "visitante": 1.95
         }
       },
       {
         "local": "Eibar",
         "visitante": "Barcelona",
         "probabilidades": {
-          "1": 8.86,
-          "X": 14.18,
-          "2": 76.96
+          "1": 8.68,
+          "X": 13.98,
+          "2": 77.34
         },
         "recomendado": "2",
         "goles_esperados": {
           "local": 0.82,
-          "visitante": 2.7
+          "visitante": 2.72
         }
       },
       {
         "local": "Eibar",
         "visitante": "Deportivo",
         "probabilidades": {
-          "1": 24.08,
-          "X": 23.09,
-          "2": 52.83
+          "1": 24.12,
+          "X": 22.59,
+          "2": 53.29
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 1.15,
-          "visitante": 1.81
+          "local": 1.19,
+          "visitante": 1.87
         }
       },
       {
         "local": "Eibar",
         "visitante": "Dux Logroño",
         "probabilidades": {
-          "1": 25.85,
-          "X": 24.5,
-          "2": 49.65
+          "1": 25.73,
+          "X": 24.44,
+          "2": 49.83
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 1.12,
-          "visitante": 1.64
+          "local": 1.11,
+          "visitante": 1.65
         }
       },
       {
         "local": "Eibar",
         "visitante": "Espanyol",
         "probabilidades": {
-          "1": 36.13,
-          "X": 25.47,
-          "2": 38.4
+          "1": 36.12,
+          "X": 25.42,
+          "2": 38.45
         },
         "recomendado": "2",
         "goles_esperados": {
@@ -13158,23 +13158,23 @@
         "local": "Eibar",
         "visitante": "FC Badalona",
         "probabilidades": {
-          "1": 30.06,
-          "X": 22.59,
-          "2": 47.35
+          "1": 29.99,
+          "X": 22.51,
+          "2": 47.51
         },
         "recomendado": "2",
         "goles_esperados": {
           "local": 1.44,
-          "visitante": 1.85
+          "visitante": 1.86
         }
       },
       {
         "local": "Eibar",
         "visitante": "Granada",
         "probabilidades": {
-          "1": 36.65,
-          "X": 27.46,
-          "2": 35.89
+          "1": 36.66,
+          "X": 27.43,
+          "2": 35.91
         },
         "recomendado": "1",
         "goles_esperados": {
@@ -13186,83 +13186,83 @@
         "local": "Eibar",
         "visitante": "Madrid CFF",
         "probabilidades": {
-          "1": 49.88,
-          "X": 20.29,
-          "2": 29.83
+          "1": 49.99,
+          "X": 20.22,
+          "2": 29.79
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 2.22,
-          "visitante": 1.7
+          "local": 2.24,
+          "visitante": 1.71
         }
       },
       {
         "local": "Eibar",
         "visitante": "Real Madrid",
         "probabilidades": {
-          "1": 21.85,
-          "X": 18.06,
-          "2": 60.09
+          "1": 21.7,
+          "X": 17.95,
+          "2": 60.35
         },
         "recomendado": "2",
         "goles_esperados": {
           "local": 1.56,
-          "visitante": 2.6
+          "visitante": 2.62
         }
       },
       {
         "local": "Eibar",
         "visitante": "Real Sociedad",
         "probabilidades": {
-          "1": 25.85,
-          "X": 24.5,
-          "2": 49.65
+          "1": 25.73,
+          "X": 24.44,
+          "2": 49.83
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 1.12,
-          "visitante": 1.64
+          "local": 1.11,
+          "visitante": 1.65
         }
       },
       {
         "local": "Eibar",
         "visitante": "Sevilla",
         "probabilidades": {
-          "1": 25.57,
-          "X": 27.04,
-          "2": 47.39
+          "1": 28.75,
+          "X": 27.91,
+          "2": 43.34
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 0.96,
-          "visitante": 1.41
+          "local": 1.01,
+          "visitante": 1.3
         }
       },
       {
         "local": "Eibar",
         "visitante": "Tenerife",
         "probabilidades": {
-          "1": 27.37,
-          "X": 22.31,
-          "2": 50.31
+          "1": 27.27,
+          "X": 22.23,
+          "2": 50.5
         },
         "recomendado": "2",
         "goles_esperados": {
           "local": 1.36,
-          "visitante": 1.9
+          "visitante": 1.92
         }
       },
       {
         "local": "Eibar",
         "visitante": "Valencia",
         "probabilidades": {
-          "1": 45.53,
-          "X": 25.01,
-          "2": 29.46
+          "1": 45.64,
+          "X": 24.94,
+          "2": 29.42
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 1.56,
+          "local": 1.57,
           "visitante": 1.21
         }
       },
@@ -13270,219 +13270,219 @@
         "local": "Espanyol",
         "visitante": "Alavés",
         "probabilidades": {
-          "1": 58.99,
-          "X": 23.23,
-          "2": 17.78
+          "1": 61.49,
+          "X": 22.73,
+          "2": 15.78
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 1.76,
-          "visitante": 0.85
+          "local": 1.79,
+          "visitante": 0.77
         }
       },
       {
         "local": "Espanyol",
         "visitante": "Athletic Club",
         "probabilidades": {
-          "1": 57.72,
-          "X": 21.78,
-          "2": 20.49
+          "1": 55.79,
+          "X": 22.93,
+          "2": 21.29
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 1.95,
-          "visitante": 1.08
+          "local": 1.82,
+          "visitante": 1.03
         }
       },
       {
         "local": "Espanyol",
         "visitante": "Atlético Madrid",
         "probabilidades": {
-          "1": 49.12,
-          "X": 21.85,
-          "2": 29.03
+          "1": 51.33,
+          "X": 22.78,
+          "2": 25.9
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 1.96,
-          "visitante": 1.47
+          "local": 1.84,
+          "visitante": 1.25
         }
       },
       {
         "local": "Espanyol",
         "visitante": "Barcelona",
         "probabilidades": {
-          "1": 21.43,
-          "X": 22.31,
-          "2": 56.26
+          "1": 23.82,
+          "X": 23.64,
+          "2": 52.53
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 1.08,
-          "visitante": 1.89
+          "local": 1.09,
+          "visitante": 1.74
         }
       },
       {
         "local": "Espanyol",
         "visitante": "Deportivo",
         "probabilidades": {
-          "1": 42.97,
-          "X": 25.18,
-          "2": 31.85
+          "1": 46.46,
+          "X": 24.81,
+          "2": 28.73
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 1.51,
-          "visitante": 1.27
+          "local": 1.59,
+          "visitante": 1.2
         }
       },
       {
         "local": "Espanyol",
         "visitante": "Dux Logroño",
         "probabilidades": {
-          "1": 44.47,
-          "X": 25.87,
-          "2": 29.65
+          "1": 47.21,
+          "X": 25.97,
+          "2": 26.82
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 1.47,
-          "visitante": 1.15
+          "local": 1.49,
+          "visitante": 1.06
         }
       },
       {
         "local": "Espanyol",
         "visitante": "Eibar",
         "probabilidades": {
-          "1": 47.12,
-          "X": 28.55,
-          "2": 24.33
+          "1": 47.73,
+          "X": 30.5,
+          "2": 21.77
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 1.3,
-          "visitante": 0.85
+          "local": 1.19,
+          "visitante": 0.7
         }
       },
       {
         "local": "Espanyol",
         "visitante": "FC Badalona",
         "probabilidades": {
-          "1": 51.42,
-          "X": 22.4,
-          "2": 26.18
+          "1": 54.55,
+          "X": 22.12,
+          "2": 23.33
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 1.89,
-          "visitante": 1.3
+          "local": 1.93,
+          "visitante": 1.19
         }
       },
       {
         "local": "Espanyol",
         "visitante": "Granada",
         "probabilidades": {
-          "1": 55.48,
-          "X": 24.88,
-          "2": 19.64
+          "1": 57.98,
+          "X": 24.49,
+          "2": 17.53
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 1.61,
-          "visitante": 0.85
+          "local": 1.64,
+          "visitante": 0.77
         }
       },
       {
         "local": "Espanyol",
         "visitante": "Madrid CFF",
         "probabilidades": {
-          "1": 72.79,
-          "X": 14.63,
-          "2": 12.58
+          "1": 75.55,
+          "X": 13.72,
+          "2": 10.73
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 2.93,
-          "visitante": 1.19
+          "local": 2.99,
+          "visitante": 1.1
         }
       },
       {
         "local": "Espanyol",
         "visitante": "Real Madrid",
         "probabilidades": {
-          "1": 44.01,
-          "X": 20.94,
-          "2": 35.05
+          "1": 47.62,
+          "X": 20.99,
+          "2": 31.39
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 2.05,
-          "visitante": 1.82
+          "local": 2.09,
+          "visitante": 1.68
         }
       },
       {
         "local": "Espanyol",
         "visitante": "Real Sociedad",
         "probabilidades": {
-          "1": 44.47,
-          "X": 25.87,
-          "2": 29.65
+          "1": 47.21,
+          "X": 25.97,
+          "2": 26.82
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 1.47,
-          "visitante": 1.15
+          "local": 1.49,
+          "visitante": 1.06
         }
       },
       {
         "local": "Espanyol",
         "visitante": "Sevilla",
         "probabilidades": {
-          "1": 42.6,
-          "X": 28.43,
-          "2": 28.97
+          "1": 48.73,
+          "X": 28.06,
+          "2": 23.22
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 1.26,
-          "visitante": 0.99
+          "local": 1.34,
+          "visitante": 0.83
         }
       },
       {
         "local": "Espanyol",
         "visitante": "Tenerife",
         "probabilidades": {
-          "1": 48.16,
-          "X": 23.12,
-          "2": 28.72
+          "1": 51.27,
+          "X": 22.99,
+          "2": 25.74
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 1.79,
-          "visitante": 1.33
+          "local": 1.82,
+          "visitante": 1.23
         }
       },
       {
         "local": "Espanyol",
         "visitante": "Valencia",
         "probabilidades": {
-          "1": 65.48,
-          "X": 20.08,
-          "2": 14.44
+          "1": 67.99,
+          "X": 19.35,
+          "2": 12.66
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 2.06,
-          "visitante": 0.85
+          "local": 2.1,
+          "visitante": 0.77
         }
       },
       {
         "local": "FC Badalona",
         "visitante": "Alavés",
         "probabilidades": {
-          "1": 35.79,
-          "X": 27.35,
-          "2": 36.86
+          "1": 35.74,
+          "X": 27.37,
+          "2": 36.89
         },
         "recomendado": "2",
         "goles_esperados": {
@@ -13494,65 +13494,65 @@
         "local": "FC Badalona",
         "visitante": "Athletic Club",
         "probabilidades": {
-          "1": 32.77,
-          "X": 24.55,
-          "2": 42.67
+          "1": 28.63,
+          "X": 24.3,
+          "2": 47.07
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 1.34,
-          "visitante": 1.57
+          "local": 1.23,
+          "visitante": 1.65
         }
       },
       {
         "local": "FC Badalona",
         "visitante": "Atlético Madrid",
         "probabilidades": {
-          "1": 23.75,
-          "X": 20.63,
-          "2": 55.62
+          "1": 23.69,
+          "X": 21.64,
+          "2": 54.67
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 1.35,
-          "visitante": 2.15
+          "local": 1.25,
+          "visitante": 1.99
         }
       },
       {
         "local": "FC Badalona",
         "visitante": "Barcelona",
         "probabilidades": {
-          "1": 7.49,
-          "X": 13.21,
-          "2": 79.3
+          "1": 7.31,
+          "X": 13.02,
+          "2": 79.67
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 0.75,
-          "visitante": 2.76
+          "local": 0.74,
+          "visitante": 2.78
         }
       },
       {
         "local": "FC Badalona",
         "visitante": "Deportivo",
         "probabilidades": {
-          "1": 21.13,
-          "X": 22.68,
-          "2": 56.19
+          "1": 21.07,
+          "X": 22.16,
+          "2": 56.77
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 1.04,
-          "visitante": 1.85
+          "local": 1.08,
+          "visitante": 1.91
         }
       },
       {
         "local": "FC Badalona",
         "visitante": "Dux Logroño",
         "probabilidades": {
-          "1": 22.82,
-          "X": 24.24,
-          "2": 52.94
+          "1": 22.65,
+          "X": 24.19,
+          "2": 53.16
         },
         "recomendado": "2",
         "goles_esperados": {
@@ -13564,23 +13564,23 @@
         "local": "FC Badalona",
         "visitante": "Eibar",
         "probabilidades": {
-          "1": 26.83,
-          "X": 29.12,
-          "2": 44.05
+          "1": 26.25,
+          "X": 30.98,
+          "2": 42.78
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 0.9,
-          "visitante": 1.24
+          "local": 0.81,
+          "visitante": 1.12
         }
       },
       {
         "local": "FC Badalona",
         "visitante": "Espanyol",
         "probabilidades": {
-          "1": 32.36,
-          "X": 25.84,
-          "2": 41.8
+          "1": 32.27,
+          "X": 25.81,
+          "2": 41.91
         },
         "recomendado": "2",
         "goles_esperados": {
@@ -13592,9 +13592,9 @@
         "local": "FC Badalona",
         "visitante": "Granada",
         "probabilidades": {
-          "1": 33.02,
+          "1": 32.94,
           "X": 27.99,
-          "2": 38.99
+          "2": 39.07
         },
         "recomendado": "2",
         "goles_esperados": {
@@ -13606,37 +13606,37 @@
         "local": "FC Badalona",
         "visitante": "Madrid CFF",
         "probabilidades": {
-          "1": 44.93,
-          "X": 21.22,
-          "2": 33.85
+          "1": 44.92,
+          "X": 21.18,
+          "2": 33.91
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 2.02,
-          "visitante": 1.74
+          "local": 2.03,
+          "visitante": 1.75
         }
       },
       {
         "local": "FC Badalona",
         "visitante": "Real Madrid",
         "probabilidades": {
-          "1": 18.68,
-          "X": 17.34,
-          "2": 63.97
+          "1": 18.49,
+          "X": 17.22,
+          "2": 64.29
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 1.41,
-          "visitante": 2.66
+          "local": 1.42,
+          "visitante": 2.68
         }
       },
       {
         "local": "FC Badalona",
         "visitante": "Real Sociedad",
         "probabilidades": {
-          "1": 22.82,
-          "X": 24.24,
-          "2": 52.94
+          "1": 22.65,
+          "X": 24.19,
+          "2": 53.16
         },
         "recomendado": "2",
         "goles_esperados": {
@@ -13648,28 +13648,28 @@
         "local": "FC Badalona",
         "visitante": "Sevilla",
         "probabilidades": {
-          "1": 22.74,
-          "X": 26.89,
-          "2": 50.37
+          "1": 25.63,
+          "X": 28.0,
+          "2": 46.37
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 0.87,
-          "visitante": 1.44
+          "local": 0.91,
+          "visitante": 1.33
         }
       },
       {
         "local": "FC Badalona",
         "visitante": "Tenerife",
         "probabilidades": {
-          "1": 24.01,
-          "X": 22.01,
-          "2": 53.98
+          "1": 23.85,
+          "X": 21.94,
+          "2": 54.22
         },
         "recomendado": "2",
         "goles_esperados": {
           "local": 1.23,
-          "visitante": 1.94
+          "visitante": 1.95
         }
       },
       {
@@ -13677,8 +13677,8 @@
         "visitante": "Valencia",
         "probabilidades": {
           "1": 41.32,
-          "X": 25.97,
-          "2": 32.71
+          "X": 25.95,
+          "2": 32.73
         },
         "recomendado": "1",
         "goles_esperados": {
@@ -13690,219 +13690,219 @@
         "local": "Granada",
         "visitante": "Alavés",
         "probabilidades": {
-          "1": 35.79,
-          "X": 27.35,
-          "2": 36.86
+          "1": 32.62,
+          "X": 27.86,
+          "2": 39.52
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 1.21,
-          "visitante": 1.23
+          "local": 1.11,
+          "visitante": 1.25
         }
       },
       {
         "local": "Granada",
         "visitante": "Athletic Club",
         "probabilidades": {
-          "1": 32.77,
-          "X": 24.55,
-          "2": 42.67
+          "1": 25.78,
+          "X": 24.27,
+          "2": 49.95
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 1.34,
-          "visitante": 1.57
+          "local": 1.13,
+          "visitante": 1.67
         }
       },
       {
         "local": "Granada",
         "visitante": "Atlético Madrid",
         "probabilidades": {
-          "1": 23.75,
-          "X": 20.63,
-          "2": 55.62
+          "1": 21.09,
+          "X": 21.31,
+          "2": 57.61
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 1.35,
-          "visitante": 2.15
+          "local": 1.15,
+          "visitante": 2.02
         }
       },
       {
         "local": "Granada",
         "visitante": "Barcelona",
         "probabilidades": {
-          "1": 7.49,
-          "X": 13.21,
-          "2": 79.3
+          "1": 6.34,
+          "X": 12.29,
+          "2": 81.37
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 0.75,
-          "visitante": 2.76
+          "local": 0.68,
+          "visitante": 2.82
         }
       },
       {
         "local": "Granada",
         "visitante": "Deportivo",
         "probabilidades": {
-          "1": 21.13,
-          "X": 22.68,
-          "2": 56.19
+          "1": 18.78,
+          "X": 21.76,
+          "2": 59.46
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 1.04,
-          "visitante": 1.85
+          "local": 0.99,
+          "visitante": 1.93
         }
       },
       {
         "local": "Granada",
         "visitante": "Dux Logroño",
         "probabilidades": {
-          "1": 22.82,
-          "X": 24.24,
-          "2": 52.94
+          "1": 20.31,
+          "X": 23.92,
+          "2": 55.77
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 1.01,
-          "visitante": 1.68
+          "local": 0.93,
+          "visitante": 1.71
         }
       },
       {
         "local": "Granada",
         "visitante": "Eibar",
         "probabilidades": {
-          "1": 26.83,
-          "X": 29.12,
-          "2": 44.05
+          "1": 23.89,
+          "X": 31.16,
+          "2": 44.94
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 0.9,
-          "visitante": 1.24
+          "local": 0.74,
+          "visitante": 1.14
         }
       },
       {
         "local": "Granada",
         "visitante": "Espanyol",
         "probabilidades": {
-          "1": 32.36,
-          "X": 25.84,
-          "2": 41.8
+          "1": 29.27,
+          "X": 26.04,
+          "2": 44.7
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 1.23,
-          "visitante": 1.44
+          "local": 1.13,
+          "visitante": 1.46
         }
       },
       {
         "local": "Granada",
         "visitante": "FC Badalona",
         "probabilidades": {
-          "1": 26.46,
-          "X": 22.44,
-          "2": 51.1
+          "1": 23.53,
+          "X": 22.15,
+          "2": 54.32
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 1.31,
-          "visitante": 1.89
+          "local": 1.2,
+          "visitante": 1.92
         }
       },
       {
         "local": "Granada",
         "visitante": "Madrid CFF",
         "probabilidades": {
-          "1": 44.93,
-          "X": 21.22,
-          "2": 33.85
+          "1": 40.84,
+          "X": 21.81,
+          "2": 37.35
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 2.02,
-          "visitante": 1.74
+          "local": 1.86,
+          "visitante": 1.77
         }
       },
       {
         "local": "Granada",
         "visitante": "Real Madrid",
         "probabilidades": {
-          "1": 18.68,
-          "X": 17.34,
-          "2": 63.97
+          "1": 16.13,
+          "X": 16.57,
+          "2": 67.29
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 1.41,
-          "visitante": 2.66
+          "local": 1.3,
+          "visitante": 2.71
         }
       },
       {
         "local": "Granada",
         "visitante": "Real Sociedad",
         "probabilidades": {
-          "1": 22.82,
-          "X": 24.24,
-          "2": 52.94
+          "1": 20.31,
+          "X": 23.92,
+          "2": 55.77
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 1.01,
-          "visitante": 1.68
+          "local": 0.93,
+          "visitante": 1.71
         }
       },
       {
         "local": "Granada",
         "visitante": "Sevilla",
         "probabilidades": {
-          "1": 22.74,
-          "X": 26.89,
-          "2": 50.37
+          "1": 23.21,
+          "X": 28.02,
+          "2": 48.77
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 0.87,
-          "visitante": 1.44
+          "local": 0.83,
+          "visitante": 1.35
         }
       },
       {
         "local": "Granada",
         "visitante": "Tenerife",
         "probabilidades": {
-          "1": 24.01,
-          "X": 22.01,
-          "2": 53.98
+          "1": 21.26,
+          "X": 21.61,
+          "2": 57.13
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 1.23,
-          "visitante": 1.94
+          "local": 1.13,
+          "visitante": 1.98
         }
       },
       {
         "local": "Granada",
         "visitante": "Valencia",
         "probabilidades": {
-          "1": 41.32,
-          "X": 25.97,
-          "2": 32.71
+          "1": 37.86,
+          "X": 26.67,
+          "2": 35.47
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 1.42,
-          "visitante": 1.23
+          "local": 1.3,
+          "visitante": 1.25
         }
       },
       {
         "local": "Madrid CFF",
         "visitante": "Alavés",
         "probabilidades": {
-          "1": 56.29,
-          "X": 24.0,
-          "2": 19.71
+          "1": 56.48,
+          "X": 23.93,
+          "2": 19.59
         },
         "recomendado": "1",
         "goles_esperados": {
@@ -13914,65 +13914,65 @@
         "local": "Madrid CFF",
         "visitante": "Athletic Club",
         "probabilidades": {
-          "1": 54.76,
-          "X": 22.46,
-          "2": 22.78
+          "1": 50.05,
+          "X": 23.69,
+          "2": 26.26
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 1.88,
-          "visitante": 1.14
+          "local": 1.73,
+          "visitante": 1.19
         }
       },
       {
         "local": "Madrid CFF",
         "visitante": "Atlético Madrid",
         "probabilidades": {
-          "1": 45.84,
-          "X": 22.15,
-          "2": 32.01
+          "1": 45.12,
+          "X": 23.13,
+          "2": 31.75
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 1.89,
-          "visitante": 1.56
+          "local": 1.76,
+          "visitante": 1.44
         }
       },
       {
         "local": "Madrid CFF",
         "visitante": "Barcelona",
         "probabilidades": {
-          "1": 19.21,
-          "X": 21.29,
-          "2": 59.5
+          "1": 19.04,
+          "X": 21.19,
+          "2": 59.78
         },
         "recomendado": "2",
         "goles_esperados": {
           "local": 1.04,
-          "visitante": 2.0
+          "visitante": 2.01
         }
       },
       {
         "local": "Madrid CFF",
         "visitante": "Deportivo",
         "probabilidades": {
-          "1": 40.08,
-          "X": 25.25,
+          "1": 40.59,
+          "X": 24.75,
           "2": 34.66
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 1.46,
-          "visitante": 1.34
+          "local": 1.51,
+          "visitante": 1.38
         }
       },
       {
         "local": "Madrid CFF",
         "visitante": "Dux Logroño",
         "probabilidades": {
-          "1": 41.66,
-          "X": 26.04,
-          "2": 32.3
+          "1": 41.67,
+          "X": 26.02,
+          "2": 32.31
         },
         "recomendado": "1",
         "goles_esperados": {
@@ -13984,27 +13984,27 @@
         "local": "Madrid CFF",
         "visitante": "Eibar",
         "probabilidades": {
-          "1": 44.59,
-          "X": 28.91,
-          "2": 26.5
+          "1": 43.21,
+          "X": 30.75,
+          "2": 26.04
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 1.25,
-          "visitante": 0.9
+          "local": 1.14,
+          "visitante": 0.81
         }
       },
       {
         "local": "Madrid CFF",
         "visitante": "Espanyol",
         "probabilidades": {
-          "1": 53.37,
-          "X": 23.81,
-          "2": 22.82
+          "1": 53.54,
+          "X": 23.73,
+          "2": 22.73
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 1.72,
+          "local": 1.73,
           "visitante": 1.04
         }
       },
@@ -14012,13 +14012,13 @@
         "local": "Madrid CFF",
         "visitante": "FC Badalona",
         "probabilidades": {
-          "1": 48.28,
-          "X": 22.82,
-          "2": 28.9
+          "1": 48.41,
+          "X": 22.75,
+          "2": 28.84
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 1.83,
+          "local": 1.84,
           "visitante": 1.37
         }
       },
@@ -14026,13 +14026,13 @@
         "local": "Madrid CFF",
         "visitante": "Granada",
         "probabilidades": {
-          "1": 52.81,
-          "X": 25.53,
-          "2": 21.65
+          "1": 52.97,
+          "X": 25.48,
+          "2": 21.55
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 1.55,
+          "local": 1.56,
           "visitante": 0.89
         }
       },
@@ -14040,23 +14040,23 @@
         "local": "Madrid CFF",
         "visitante": "Real Madrid",
         "probabilidades": {
-          "1": 40.54,
-          "X": 20.97,
-          "2": 38.49
+          "1": 40.6,
+          "X": 20.91,
+          "2": 38.5
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 1.98,
-          "visitante": 1.93
+          "local": 1.99,
+          "visitante": 1.94
         }
       },
       {
         "local": "Madrid CFF",
         "visitante": "Real Sociedad",
         "probabilidades": {
-          "1": 41.66,
-          "X": 26.04,
-          "2": 32.3
+          "1": 41.67,
+          "X": 26.02,
+          "2": 32.31
         },
         "recomendado": "1",
         "goles_esperados": {
@@ -14068,27 +14068,27 @@
         "local": "Madrid CFF",
         "visitante": "Sevilla",
         "probabilidades": {
-          "1": 40.03,
-          "X": 28.56,
-          "2": 31.41
+          "1": 43.76,
+          "X": 28.33,
+          "2": 27.91
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 1.21,
-          "visitante": 1.04
+          "local": 1.28,
+          "visitante": 0.96
         }
       },
       {
         "local": "Madrid CFF",
         "visitante": "Tenerife",
         "probabilidades": {
-          "1": 45.05,
-          "X": 23.4,
-          "2": 31.55
+          "1": 45.13,
+          "X": 23.35,
+          "2": 31.52
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 1.72,
+          "local": 1.73,
           "visitante": 1.41
         }
       },
@@ -14096,13 +14096,13 @@
         "local": "Madrid CFF",
         "visitante": "Valencia",
         "probabilidades": {
-          "1": 62.8,
-          "X": 21.01,
-          "2": 16.19
+          "1": 63.07,
+          "X": 20.88,
+          "2": 16.05
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 1.98,
+          "local": 2.0,
           "visitante": 0.89
         }
       },
@@ -14110,13 +14110,13 @@
         "local": "Real Madrid",
         "visitante": "Alavés",
         "probabilidades": {
-          "1": 72.89,
-          "X": 15.67,
-          "2": 11.44
+          "1": 73.2,
+          "X": 15.52,
+          "2": 11.28
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 2.61,
+          "local": 2.63,
           "visitante": 0.95
         }
       },
@@ -14124,69 +14124,69 @@
         "local": "Real Madrid",
         "visitante": "Athletic Club",
         "probabilidades": {
-          "1": 71.99,
-          "X": 14.93,
-          "2": 13.08
+          "1": 67.31,
+          "X": 16.69,
+          "2": 16.0
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 2.9,
-          "visitante": 1.21
+          "local": 2.68,
+          "visitante": 1.27
         }
       },
       {
         "local": "Real Madrid",
         "visitante": "Atlético Madrid",
         "probabilidades": {
-          "1": 63.55,
-          "X": 16.47,
-          "2": 19.98
+          "1": 62.52,
+          "X": 17.31,
+          "2": 20.17
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 2.92,
-          "visitante": 1.66
+          "local": 2.72,
+          "visitante": 1.54
         }
       },
       {
         "local": "Real Madrid",
         "visitante": "Barcelona",
         "probabilidades": {
-          "1": 29.32,
-          "X": 20.81,
-          "2": 49.87
+          "1": 29.18,
+          "X": 20.74,
+          "2": 50.08
         },
         "recomendado": "2",
         "goles_esperados": {
           "local": 1.61,
-          "visitante": 2.13
+          "visitante": 2.14
         }
       },
       {
         "local": "Real Madrid",
         "visitante": "Deportivo",
         "probabilidades": {
-          "1": 56.06,
-          "X": 20.05,
-          "2": 23.88
+          "1": 56.95,
+          "X": 19.51,
+          "2": 23.54
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 2.25,
-          "visitante": 1.43
+          "local": 2.34,
+          "visitante": 1.47
         }
       },
       {
         "local": "Real Madrid",
         "visitante": "Dux Logroño",
         "probabilidades": {
-          "1": 57.63,
-          "X": 20.29,
-          "2": 22.08
+          "1": 57.78,
+          "X": 20.22,
+          "2": 22.0
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 2.19,
+          "local": 2.2,
           "visitante": 1.3
         }
       },
@@ -14194,27 +14194,27 @@
         "local": "Real Madrid",
         "visitante": "Eibar",
         "probabilidades": {
-          "1": 60.22,
-          "X": 21.69,
-          "2": 18.09
+          "1": 58.54,
+          "X": 23.26,
+          "2": 18.2
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 1.93,
-          "visitante": 0.95
+          "local": 1.76,
+          "visitante": 0.87
         }
       },
       {
         "local": "Real Madrid",
         "visitante": "Espanyol",
         "probabilidades": {
-          "1": 70.29,
-          "X": 16.14,
-          "2": 13.56
+          "1": 70.6,
+          "X": 16.0,
+          "2": 13.4
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 2.66,
+          "local": 2.68,
           "visitante": 1.11
         }
       },
@@ -14222,27 +14222,27 @@
         "local": "Real Madrid",
         "visitante": "FC Badalona",
         "probabilidades": {
-          "1": 65.75,
-          "X": 16.48,
-          "2": 17.77
+          "1": 66.05,
+          "X": 16.34,
+          "2": 17.61
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 2.82,
-          "visitante": 1.46
+          "local": 2.84,
+          "visitante": 1.47
         }
       },
       {
         "local": "Real Madrid",
         "visitante": "Granada",
         "probabilidades": {
-          "1": 69.31,
-          "X": 17.45,
-          "2": 13.24
+          "1": 69.6,
+          "X": 17.31,
+          "2": 13.09
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 2.4,
+          "local": 2.41,
           "visitante": 0.95
         }
       },
@@ -14250,13 +14250,13 @@
         "local": "Real Madrid",
         "visitante": "Madrid CFF",
         "probabilidades": {
-          "1": 85.93,
-          "X": 7.93,
-          "2": 6.14
+          "1": 86.27,
+          "X": 7.75,
+          "2": 5.98
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 4.36,
+          "local": 4.41,
           "visitante": 1.35
         }
       },
@@ -14264,13 +14264,13 @@
         "local": "Real Madrid",
         "visitante": "Real Sociedad",
         "probabilidades": {
-          "1": 57.63,
-          "X": 20.29,
-          "2": 22.08
+          "1": 57.78,
+          "X": 20.22,
+          "2": 22.0
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 2.19,
+          "local": 2.2,
           "visitante": 1.3
         }
       },
@@ -14278,41 +14278,41 @@
         "local": "Real Madrid",
         "visitante": "Sevilla",
         "probabilidades": {
-          "1": 55.18,
-          "X": 22.51,
-          "2": 22.31
+          "1": 59.55,
+          "X": 21.41,
+          "2": 19.04
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 1.87,
-          "visitante": 1.11
+          "local": 1.98,
+          "visitante": 1.03
         }
       },
       {
         "local": "Real Madrid",
         "visitante": "Tenerife",
         "probabilidades": {
-          "1": 62.19,
-          "X": 17.59,
-          "2": 20.22
+          "1": 62.44,
+          "X": 17.47,
+          "2": 20.08
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 2.66,
-          "visitante": 1.5
+          "local": 2.68,
+          "visitante": 1.51
         }
       },
       {
         "local": "Real Madrid",
         "visitante": "Valencia",
         "probabilidades": {
-          "1": 79.14,
-          "X": 12.44,
-          "2": 8.43
+          "1": 79.5,
+          "X": 12.24,
+          "2": 8.26
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 3.06,
+          "local": 3.09,
           "visitante": 0.95
         }
       },
@@ -14320,219 +14320,219 @@
         "local": "Real Sociedad",
         "visitante": "Alavés",
         "probabilidades": {
-          "1": 41.65,
-          "X": 25.71,
-          "2": 32.65
+          "1": 40.87,
+          "X": 26.93,
+          "2": 32.2
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 1.44,
-          "visitante": 1.25
+          "local": 1.34,
+          "visitante": 1.15
         }
       },
       {
         "local": "Real Sociedad",
         "visitante": "Athletic Club",
         "probabilidades": {
-          "1": 38.61,
-          "X": 23.47,
-          "2": 37.92
+          "1": 33.66,
+          "X": 24.67,
+          "2": 41.67
         },
-        "recomendado": "1",
+        "recomendado": "2",
         "goles_esperados": {
-          "local": 1.6,
-          "visitante": 1.59
+          "local": 1.36,
+          "visitante": 1.54
         }
       },
       {
         "local": "Real Sociedad",
         "visitante": "Atlético Madrid",
         "probabilidades": {
-          "1": 28.73,
-          "X": 20.58,
-          "2": 50.69
+          "1": 28.51,
+          "X": 22.55,
+          "2": 48.94
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 1.61,
-          "visitante": 2.18
+          "local": 1.38,
+          "visitante": 1.87
         }
       },
       {
         "local": "Real Sociedad",
         "visitante": "Barcelona",
         "probabilidades": {
-          "1": 9.23,
-          "X": 13.91,
-          "2": 76.86
+          "1": 9.48,
+          "X": 14.97,
+          "2": 75.54
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 0.89,
-          "visitante": 2.79
+          "local": 0.82,
+          "visitante": 2.6
         }
       },
       {
         "local": "Real Sociedad",
         "visitante": "Deportivo",
         "probabilidades": {
-          "1": 25.34,
-          "X": 22.6,
-          "2": 52.06
+          "1": 25.39,
+          "X": 23.27,
+          "2": 51.34
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 1.24,
-          "visitante": 1.87
+          "local": 1.19,
+          "visitante": 1.78
         }
       },
       {
         "local": "Real Sociedad",
         "visitante": "Dux Logroño",
         "probabilidades": {
-          "1": 27.19,
-          "X": 23.93,
-          "2": 48.88
+          "1": 26.94,
+          "X": 25.09,
+          "2": 47.97
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 1.21,
-          "visitante": 1.7
+          "local": 1.11,
+          "visitante": 1.57
         }
       },
       {
         "local": "Real Sociedad",
         "visitante": "Eibar",
         "probabilidades": {
-          "1": 31.47,
-          "X": 28.08,
-          "2": 40.45
+          "1": 30.25,
+          "X": 31.27,
+          "2": 38.48
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 1.07,
-          "visitante": 1.25
+          "local": 0.89,
+          "visitante": 1.05
         }
       },
       {
         "local": "Real Sociedad",
         "visitante": "Espanyol",
         "probabilidades": {
-          "1": 38.0,
-          "X": 24.66,
-          "2": 37.34
+          "1": 37.41,
+          "X": 25.78,
+          "2": 36.81
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 1.47,
-          "visitante": 1.45
+          "local": 1.36,
+          "visitante": 1.35
         }
       },
       {
         "local": "Real Sociedad",
         "visitante": "FC Badalona",
         "probabilidades": {
-          "1": 31.67,
-          "X": 22.05,
-          "2": 46.28
+          "1": 31.4,
+          "X": 23.02,
+          "2": 45.58
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 1.56,
-          "visitante": 1.91
+          "local": 1.44,
+          "visitante": 1.78
         }
       },
       {
         "local": "Real Sociedad",
         "visitante": "Granada",
         "probabilidades": {
-          "1": 38.53,
-          "X": 26.53,
-          "2": 34.94
+          "1": 37.82,
+          "X": 27.79,
+          "2": 34.39
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 1.32,
-          "visitante": 1.25
+          "local": 1.22,
+          "visitante": 1.15
         }
       },
       {
         "local": "Real Sociedad",
         "visitante": "Madrid CFF",
         "probabilidades": {
-          "1": 52.39,
-          "X": 19.36,
-          "2": 28.25
+          "1": 51.56,
+          "X": 20.23,
+          "2": 28.22
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 2.41,
-          "visitante": 1.76
+          "local": 2.24,
+          "visitante": 1.64
         }
       },
       {
         "local": "Real Sociedad",
         "visitante": "Real Madrid",
         "probabilidades": {
-          "1": 23.08,
-          "X": 17.8,
-          "2": 59.11
+          "1": 23.18,
+          "X": 18.66,
+          "2": 58.17
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 1.69,
-          "visitante": 2.69
+          "local": 1.56,
+          "visitante": 2.5
         }
       },
       {
         "local": "Real Sociedad",
         "visitante": "Sevilla",
         "probabilidades": {
-          "1": 26.89,
-          "X": 26.35,
-          "2": 46.76
+          "1": 29.85,
+          "X": 28.49,
+          "2": 41.66
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 1.03,
-          "visitante": 1.45
+          "local": 1.01,
+          "visitante": 1.24
         }
       },
       {
         "local": "Real Sociedad",
         "visitante": "Tenerife",
         "probabilidades": {
-          "1": 28.84,
-          "X": 21.82,
-          "2": 49.33
+          "1": 28.65,
+          "X": 22.82,
+          "2": 48.53
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 1.47,
-          "visitante": 1.97
+          "local": 1.36,
+          "visitante": 1.83
         }
       },
       {
         "local": "Real Sociedad",
         "visitante": "Valencia",
         "probabilidades": {
-          "1": 47.78,
-          "X": 23.94,
-          "2": 28.28
+          "1": 46.89,
+          "X": 25.07,
+          "2": 28.04
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 1.69,
-          "visitante": 1.25
+          "local": 1.57,
+          "visitante": 1.15
         }
       },
       {
         "local": "Sevilla",
         "visitante": "Alavés",
         "probabilidades": {
-          "1": 36.91,
-          "X": 26.38,
-          "2": 36.71
+          "1": 36.88,
+          "X": 26.39,
+          "2": 36.73
         },
         "recomendado": "1",
         "goles_esperados": {
@@ -14544,65 +14544,65 @@
         "local": "Sevilla",
         "visitante": "Athletic Club",
         "probabilidades": {
-          "1": 33.72,
-          "X": 23.75,
-          "2": 42.53
+          "1": 29.42,
+          "X": 23.51,
+          "2": 47.07
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 1.45,
-          "visitante": 1.65
+          "local": 1.33,
+          "visitante": 1.73
         }
       },
       {
         "local": "Sevilla",
         "visitante": "Atlético Madrid",
         "probabilidades": {
-          "1": 24.28,
-          "X": 20.0,
-          "2": 55.72
+          "1": 24.24,
+          "X": 20.96,
+          "2": 54.8
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 1.46,
-          "visitante": 2.26
+          "local": 1.35,
+          "visitante": 2.1
         }
       },
       {
         "local": "Sevilla",
         "visitante": "Barcelona",
         "probabilidades": {
-          "1": 7.43,
-          "X": 12.53,
-          "2": 80.04
+          "1": 7.25,
+          "X": 12.34,
+          "2": 80.41
         },
         "recomendado": "2",
         "goles_esperados": {
           "local": 0.8,
-          "visitante": 2.9
+          "visitante": 2.93
         }
       },
       {
         "local": "Sevilla",
         "visitante": "Deportivo",
         "probabilidades": {
-          "1": 21.58,
-          "X": 21.93,
-          "2": 56.49
+          "1": 21.53,
+          "X": 21.43,
+          "2": 57.04
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 1.12,
-          "visitante": 1.94
+          "local": 1.16,
+          "visitante": 2.01
         }
       },
       {
         "local": "Sevilla",
         "visitante": "Dux Logroño",
         "probabilidades": {
-          "1": 23.36,
-          "X": 23.44,
-          "2": 53.21
+          "1": 23.19,
+          "X": 23.38,
+          "2": 53.43
         },
         "recomendado": "2",
         "goles_esperados": {
@@ -14614,51 +14614,51 @@
         "local": "Sevilla",
         "visitante": "Eibar",
         "probabilidades": {
-          "1": 27.61,
-          "X": 28.12,
-          "2": 44.27
+          "1": 27.06,
+          "X": 29.89,
+          "2": 43.05
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 0.96,
-          "visitante": 1.3
+          "local": 0.87,
+          "visitante": 1.18
         }
       },
       {
         "local": "Sevilla",
         "visitante": "Espanyol",
         "probabilidades": {
-          "1": 33.31,
-          "X": 24.97,
-          "2": 41.71
+          "1": 33.24,
+          "X": 24.94,
+          "2": 41.81
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 1.32,
-          "visitante": 1.51
+          "local": 1.33,
+          "visitante": 1.52
         }
       },
       {
         "local": "Sevilla",
         "visitante": "FC Badalona",
         "probabilidades": {
-          "1": 27.12,
-          "X": 21.74,
-          "2": 51.14
+          "1": 27.0,
+          "X": 21.66,
+          "2": 51.34
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 1.4,
-          "visitante": 1.99
+          "local": 1.41,
+          "visitante": 2.0
         }
       },
       {
         "local": "Sevilla",
         "visitante": "Granada",
         "probabilidades": {
-          "1": 34.04,
+          "1": 33.98,
           "X": 27.01,
-          "2": 38.95
+          "2": 39.01
         },
         "recomendado": "2",
         "goles_esperados": {
@@ -14670,37 +14670,37 @@
         "local": "Sevilla",
         "visitante": "Madrid CFF",
         "probabilidades": {
-          "1": 46.33,
-          "X": 20.43,
-          "2": 33.24
+          "1": 46.35,
+          "X": 20.38,
+          "2": 33.27
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 2.17,
-          "visitante": 1.83
+          "local": 2.18,
+          "visitante": 1.84
         }
       },
       {
         "local": "Sevilla",
         "visitante": "Real Madrid",
         "probabilidades": {
-          "1": 19.0,
-          "X": 16.8,
-          "2": 64.21
+          "1": 18.81,
+          "X": 16.68,
+          "2": 64.51
         },
         "recomendado": "2",
         "goles_esperados": {
           "local": 1.52,
-          "visitante": 2.8
+          "visitante": 2.82
         }
       },
       {
         "local": "Sevilla",
         "visitante": "Real Sociedad",
         "probabilidades": {
-          "1": 23.36,
-          "X": 23.44,
-          "2": 53.21
+          "1": 23.19,
+          "X": 23.38,
+          "2": 53.43
         },
         "recomendado": "2",
         "goles_esperados": {
@@ -14712,27 +14712,27 @@
         "local": "Sevilla",
         "visitante": "Tenerife",
         "probabilidades": {
-          "1": 24.56,
-          "X": 21.32,
-          "2": 54.12
+          "1": 24.41,
+          "X": 21.24,
+          "2": 54.35
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 1.32,
-          "visitante": 2.05
+          "local": 1.33,
+          "visitante": 2.06
         }
       },
       {
         "local": "Sevilla",
         "visitante": "Valencia",
         "probabilidades": {
-          "1": 42.64,
-          "X": 24.99,
+          "1": 42.67,
+          "X": 24.96,
           "2": 32.37
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 1.52,
+          "local": 1.53,
           "visitante": 1.3
         }
       },
@@ -14740,219 +14740,219 @@
         "local": "Tenerife",
         "visitante": "Alavés",
         "probabilidades": {
-          "1": 44.26,
-          "X": 27.63,
-          "2": 28.12
+          "1": 42.99,
+          "X": 29.34,
+          "2": 27.67
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 1.33,
-          "visitante": 1.0
+          "local": 1.21,
+          "visitante": 0.91
         }
       },
       {
         "local": "Tenerife",
         "visitante": "Athletic Club",
         "probabilidades": {
-          "1": 42.0,
-          "X": 25.38,
-          "2": 32.61
+          "1": 36.77,
+          "X": 27.37,
+          "2": 35.86
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 1.48,
-          "visitante": 1.27
+          "local": 1.23,
+          "visitante": 1.21
         }
       },
       {
         "local": "Tenerife",
         "visitante": "Atlético Madrid",
         "probabilidades": {
-          "1": 33.02,
-          "X": 23.09,
-          "2": 43.89
+          "1": 32.2,
+          "X": 25.54,
+          "2": 42.26
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 1.49,
-          "visitante": 1.75
+          "local": 1.25,
+          "visitante": 1.47
         }
       },
       {
         "local": "Tenerife",
         "visitante": "Barcelona",
         "probabilidades": {
-          "1": 12.27,
-          "X": 18.16,
-          "2": 69.57
+          "1": 12.47,
+          "X": 19.69,
+          "2": 67.84
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 0.82,
-          "visitante": 2.24
+          "local": 0.74,
+          "visitante": 2.05
         }
       },
       {
         "local": "Tenerife",
         "visitante": "Deportivo",
         "probabilidades": {
-          "1": 29.0,
-          "X": 25.65,
-          "2": 45.35
+          "1": 28.83,
+          "X": 26.67,
+          "2": 44.5
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 1.15,
-          "visitante": 1.5
+          "local": 1.08,
+          "visitante": 1.41
         }
       },
       {
         "local": "Tenerife",
         "visitante": "Dux Logroño",
         "probabilidades": {
-          "1": 30.62,
-          "X": 26.89,
-          "2": 42.48
+          "1": 30.02,
+          "X": 28.5,
+          "2": 41.48
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 1.11,
-          "visitante": 1.36
+          "local": 1.01,
+          "visitante": 1.24
         }
       },
       {
         "local": "Tenerife",
         "visitante": "Eibar",
         "probabilidades": {
-          "1": 34.05,
-          "X": 30.95,
-          "2": 35.0
+          "1": 32.08,
+          "X": 34.87,
+          "2": 33.05
         },
-        "recomendado": "2",
+        "recomendado": "X",
         "goles_esperados": {
-          "local": 0.99,
-          "visitante": 1.0
+          "local": 0.81,
+          "visitante": 0.83
         }
       },
       {
         "local": "Tenerife",
         "visitante": "Espanyol",
         "probabilidades": {
-          "1": 41.11,
-          "X": 26.72,
-          "2": 32.17
+          "1": 40.07,
+          "X": 28.29,
+          "2": 31.63
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 1.36,
-          "visitante": 1.17
+          "local": 1.23,
+          "visitante": 1.06
         }
       },
       {
         "local": "Tenerife",
         "visitante": "FC Badalona",
         "probabilidades": {
-          "1": 35.62,
-          "X": 24.4,
-          "2": 39.97
+          "1": 34.98,
+          "X": 25.76,
+          "2": 39.26
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 1.44,
-          "visitante": 1.53
+          "local": 1.31,
+          "visitante": 1.4
         }
       },
       {
         "local": "Tenerife",
         "visitante": "Granada",
         "probabilidades": {
-          "1": 41.15,
-          "X": 28.72,
-          "2": 30.13
+          "1": 39.97,
+          "X": 30.47,
+          "2": 29.55
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 1.22,
-          "visitante": 1.0
+          "local": 1.11,
+          "visitante": 0.91
         }
       },
       {
         "local": "Tenerife",
         "visitante": "Madrid CFF",
         "probabilidades": {
-          "1": 55.84,
-          "X": 20.19,
-          "2": 23.97
+          "1": 54.52,
+          "X": 21.43,
+          "2": 24.05
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 2.22,
-          "visitante": 1.41
+          "local": 2.03,
+          "visitante": 1.29
         }
       },
       {
         "local": "Tenerife",
         "visitante": "Real Madrid",
         "probabilidades": {
-          "1": 27.78,
-          "X": 20.68,
-          "2": 51.54
+          "1": 27.63,
+          "X": 21.84,
+          "2": 50.52
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 1.56,
-          "visitante": 2.16
+          "local": 1.42,
+          "visitante": 1.97
         }
       },
       {
         "local": "Tenerife",
         "visitante": "Real Sociedad",
         "probabilidades": {
-          "1": 30.62,
-          "X": 26.89,
-          "2": 42.48
+          "1": 30.02,
+          "X": 28.5,
+          "2": 41.48
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 1.11,
-          "visitante": 1.36
+          "local": 1.01,
+          "visitante": 1.24
         }
       },
       {
         "local": "Tenerife",
         "visitante": "Sevilla",
         "probabilidades": {
-          "1": 29.82,
-          "X": 29.55,
-          "2": 40.63
+          "1": 32.21,
+          "X": 31.9,
+          "2": 35.88
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 0.95,
-          "visitante": 1.17
+          "local": 0.91,
+          "visitante": 0.98
         }
       },
       {
         "local": "Tenerife",
         "visitante": "Valencia",
         "probabilidades": {
-          "1": 50.3,
-          "X": 25.4,
-          "2": 24.3
+          "1": 48.89,
+          "X": 27.01,
+          "2": 24.1
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 1.56,
-          "visitante": 1.0
+          "local": 1.42,
+          "visitante": 0.91
         }
       },
       {
         "local": "Valencia",
         "visitante": "Alavés",
         "probabilidades": {
-          "1": 39.97,
-          "X": 28.59,
-          "2": 31.44
+          "1": 39.95,
+          "X": 28.62,
+          "2": 31.43
         },
         "recomendado": "1",
         "goles_esperados": {
@@ -14964,93 +14964,93 @@
         "local": "Valencia",
         "visitante": "Athletic Club",
         "probabilidades": {
-          "1": 37.53,
-          "X": 26.01,
-          "2": 36.46
+          "1": 33.3,
+          "X": 26.2,
+          "2": 40.5
         },
-        "recomendado": "1",
+        "recomendado": "2",
         "goles_esperados": {
-          "local": 1.34,
-          "visitante": 1.32
+          "local": 1.23,
+          "visitante": 1.39
         }
       },
       {
         "local": "Valencia",
         "visitante": "Atlético Madrid",
         "probabilidades": {
-          "1": 28.78,
-          "X": 22.94,
-          "2": 48.28
+          "1": 28.51,
+          "X": 24.02,
+          "2": 47.47
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 1.35,
-          "visitante": 1.81
+          "local": 1.25,
+          "visitante": 1.68
         }
       },
       {
         "local": "Valencia",
         "visitante": "Barcelona",
         "probabilidades": {
-          "1": 10.27,
-          "X": 16.92,
-          "2": 72.81
+          "1": 10.08,
+          "X": 16.75,
+          "2": 73.16
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 0.75,
-          "visitante": 2.33
+          "local": 0.74,
+          "visitante": 2.34
         }
       },
       {
         "local": "Valencia",
         "visitante": "Deportivo",
         "probabilidades": {
-          "1": 25.39,
-          "X": 25.38,
-          "2": 49.23
+          "1": 25.46,
+          "X": 24.87,
+          "2": 49.68
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 1.04,
-          "visitante": 1.56
+          "local": 1.08,
+          "visitante": 1.61
         }
       },
       {
         "local": "Valencia",
         "visitante": "Dux Logroño",
         "probabilidades": {
-          "1": 26.99,
-          "X": 26.79,
-          "2": 46.22
+          "1": 26.84,
+          "X": 26.78,
+          "2": 46.38
         },
         "recomendado": "2",
         "goles_esperados": {
           "local": 1.01,
-          "visitante": 1.41
+          "visitante": 1.42
         }
       },
       {
         "local": "Valencia",
         "visitante": "Eibar",
         "probabilidades": {
-          "1": 30.48,
-          "X": 31.33,
-          "2": 38.19
+          "1": 29.61,
+          "X": 33.31,
+          "2": 37.08
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 0.9,
-          "visitante": 1.04
+          "local": 0.81,
+          "visitante": 0.94
         }
       },
       {
         "local": "Valencia",
         "visitante": "Espanyol",
         "probabilidades": {
-          "1": 36.83,
+          "1": 36.77,
           "X": 27.37,
-          "2": 35.8
+          "2": 35.86
         },
         "recomendado": "1",
         "goles_esperados": {
@@ -15062,23 +15062,23 @@
         "local": "Valencia",
         "visitante": "FC Badalona",
         "probabilidades": {
-          "1": 31.36,
-          "X": 24.5,
-          "2": 44.14
+          "1": 31.26,
+          "X": 24.46,
+          "2": 44.29
         },
         "recomendado": "2",
         "goles_esperados": {
           "local": 1.31,
-          "visitante": 1.59
+          "visitante": 1.6
         }
       },
       {
         "local": "Valencia",
         "visitante": "Granada",
         "probabilidades": {
-          "1": 37.06,
-          "X": 29.51,
-          "2": 33.43
+          "1": 37.01,
+          "X": 29.53,
+          "2": 33.46
         },
         "recomendado": "1",
         "goles_esperados": {
@@ -15090,13 +15090,13 @@
         "local": "Valencia",
         "visitante": "Madrid CFF",
         "probabilidades": {
-          "1": 50.48,
-          "X": 21.51,
+          "1": 50.53,
+          "X": 21.47,
           "2": 28.01
         },
         "recomendado": "1",
         "goles_esperados": {
-          "local": 2.02,
+          "local": 2.03,
           "visitante": 1.47
         }
       },
@@ -15104,56 +15104,56 @@
         "local": "Valencia",
         "visitante": "Real Madrid",
         "probabilidades": {
-          "1": 23.74,
-          "X": 20.08,
-          "2": 56.18
+          "1": 23.58,
+          "X": 20.0,
+          "2": 56.42
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 1.41,
-          "visitante": 2.24
+          "local": 1.42,
+          "visitante": 2.25
         }
       },
       {
         "local": "Valencia",
         "visitante": "Real Sociedad",
         "probabilidades": {
-          "1": 26.99,
-          "X": 26.79,
-          "2": 46.22
+          "1": 26.84,
+          "X": 26.78,
+          "2": 46.38
         },
         "recomendado": "2",
         "goles_esperados": {
           "local": 1.01,
-          "visitante": 1.41
+          "visitante": 1.42
         }
       },
       {
         "local": "Valencia",
         "visitante": "Sevilla",
         "probabilidades": {
-          "1": 26.44,
-          "X": 29.54,
-          "2": 44.02
+          "1": 29.41,
+          "X": 30.35,
+          "2": 40.24
         },
         "recomendado": "2",
         "goles_esperados": {
-          "local": 0.87,
-          "visitante": 1.21
+          "local": 0.91,
+          "visitante": 1.12
         }
       },
       {
         "local": "Valencia",
         "visitante": "Tenerife",
         "probabilidades": {
-          "1": 28.75,
-          "X": 24.34,
-          "2": 46.9
+          "1": 28.63,
+          "X": 24.3,
+          "2": 47.07
         },
         "recomendado": "2",
         "goles_esperados": {
           "local": 1.23,
-          "visitante": 1.64
+          "visitante": 1.65
         }
       }
     ],
@@ -68087,7 +68087,7 @@
   "cobertura_extra": {
     "LIGAF": {
       "ok": true,
-      "partidos": 106,
+      "partidos": 111,
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.w.1/scoreboard?dates=2026&limit=500"
     },
     "UCL": {

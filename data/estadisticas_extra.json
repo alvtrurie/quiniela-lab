@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-12T23:05:00.433112+00:00",
+  "actualizado": "2026-12-13T22:49:50.747915+00:00",
   "fuente": "ESPN scoreboard, resultados públicos no oficiales",
   "competiciones": {
     "LIGAF": [
@@ -956,6 +956,51 @@
         "goles_visitante": 3,
         "resultado": "A",
         "id": "401882436"
+      },
+      {
+        "fecha": "2026-12-13",
+        "local": "Granada",
+        "visitante": "Athletic Club",
+        "goles_local": 0,
+        "goles_visitante": 2,
+        "resultado": "A",
+        "id": "401882432"
+      },
+      {
+        "fecha": "2026-12-13",
+        "local": "Real Sociedad",
+        "visitante": "Atlético Madrid",
+        "goles_local": 0,
+        "goles_visitante": 0,
+        "resultado": "D",
+        "id": "401882430"
+      },
+      {
+        "fecha": "2026-12-13",
+        "local": "Espanyol",
+        "visitante": "Sevilla",
+        "goles_local": 2,
+        "goles_visitante": 0,
+        "resultado": "H",
+        "id": "401882433"
+      },
+      {
+        "fecha": "2026-12-13",
+        "local": "Tenerife",
+        "visitante": "Eibar",
+        "goles_local": 0,
+        "goles_visitante": 0,
+        "resultado": "D",
+        "id": "401882435"
+      },
+      {
+        "fecha": "2026-12-13",
+        "local": "Dux Logroño",
+        "visitante": "Deportivo",
+        "goles_local": 2,
+        "goles_visitante": 2,
+        "resultado": "D",
+        "id": "401882434"
       }
     ],
     "UCL": [
@@ -3722,7 +3767,7 @@
   "estado": {
     "LIGAF": {
       "ok": true,
-      "partidos": 106,
+      "partidos": 111,
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.w.1/scoreboard?dates=2026&limit=500"
     },
     "UCL": {

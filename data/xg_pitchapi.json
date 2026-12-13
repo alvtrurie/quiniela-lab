@@ -1414,6 +1414,42 @@
         "goles_visitante": 1,
         "xg_local": 2.84,
         "xg_visitante": 1.47
+      },
+      "m_00Ws6m": {
+        "fecha": "2026-12-13",
+        "local": "Atlético Madrid",
+        "visitante": "Valencia",
+        "goles_local": 2,
+        "goles_visitante": 2,
+        "xg_local": 0.56,
+        "xg_visitante": 1.22
+      },
+      "m_3XVYnj": {
+        "fecha": "2026-12-13",
+        "local": "Deportivo A Coruña",
+        "visitante": "Athletic Club",
+        "goles_local": 1,
+        "goles_visitante": 1,
+        "xg_local": 0.6,
+        "xg_visitante": 1.48
+      },
+      "m_0XSCpa": {
+        "fecha": "2026-12-13",
+        "local": "Real Sociedad",
+        "visitante": "Getafe",
+        "goles_local": 2,
+        "goles_visitante": 0,
+        "xg_local": 2.15,
+        "xg_visitante": 1.04
+      },
+      "m_0ZUVTx": {
+        "fecha": "2026-12-13",
+        "local": "Real Madrid",
+        "visitante": "Osasuna",
+        "goles_local": 5,
+        "goles_visitante": 0,
+        "xg_local": 4.0,
+        "xg_visitante": 0.87
       }
     },
     "SP2": {
@@ -3135,6 +3171,51 @@
         "goles_visitante": 1,
         "xg_local": 1.75,
         "xg_visitante": 1.94
+      },
+      "m_4ZSvBU": {
+        "fecha": "2026-12-13",
+        "local": "Eibar",
+        "visitante": "Sporting Gijón",
+        "goles_local": 0,
+        "goles_visitante": 0,
+        "xg_local": 1.57,
+        "xg_visitante": 0.81
+      },
+      "m_2tBfgh": {
+        "fecha": "2026-12-13",
+        "local": "Granada",
+        "visitante": "Girona",
+        "goles_local": 0,
+        "goles_visitante": 0,
+        "xg_local": 2.9,
+        "xg_visitante": 1.12
+      },
+      "m_39B0cY": {
+        "fecha": "2026-12-13",
+        "local": "Córdoba",
+        "visitante": "Castellón",
+        "goles_local": 1,
+        "goles_visitante": 4,
+        "xg_local": 2.2,
+        "xg_visitante": 2.62
+      },
+      "m_2wHlf9": {
+        "fecha": "2026-12-13",
+        "local": "Mallorca",
+        "visitante": "Burgos CF",
+        "goles_local": 1,
+        "goles_visitante": 0,
+        "xg_local": 0.97,
+        "xg_visitante": 1.7
+      },
+      "m_0zeTz8": {
+        "fecha": "2026-12-13",
+        "local": "Real Valladolid",
+        "visitante": "Tenerife",
+        "goles_local": 2,
+        "goles_visitante": 1,
+        "xg_local": 0.61,
+        "xg_visitante": 0.96
       }
     }
   }
