@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T17:56:54.248442+00:00",
+  "actualizado": "2026-12-17T14:20:06.048850+00:00",
   "fuente": "ESPN scoreboard, resultados públicos no oficiales",
   "competiciones": {
     "LIGAF": [
@@ -1001,6 +1001,15 @@
         "goles_visitante": 2,
         "resultado": "D",
         "id": "401882434"
+      },
+      {
+        "fecha": "2026-12-16",
+        "local": "Tenerife",
+        "visitante": "Alavés",
+        "goles_local": 1,
+        "goles_visitante": 0,
+        "resultado": "H",
+        "id": "401882466"
       }
     ],
     "UCL": [
@@ -3767,7 +3776,7 @@
   "estado": {
     "LIGAF": {
       "ok": true,
-      "partidos": 111,
+      "partidos": 112,
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.w.1/scoreboard?dates=2026&limit=500"
     },
     "UCL": {
