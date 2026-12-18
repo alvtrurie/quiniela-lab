@@ -1,8 +1,8 @@
 {
-  "numero": 30,
+  "numero": 31,
   "temporada": "2026-2027",
-  "fecha_inicio": "2026-12-15",
-  "fecha_fin": "2026-12-17",
+  "fecha_inicio": "2026-12-19",
+  "fecha_fin": "2026-12-21",
   "estado": "verificada",
   "verificacion": "Composición y fechas extraídas de quinielafutbol",
   "fuentes": [
@@ -11,91 +11,91 @@
   "partidos": [
     {
       "posicion": 1,
-      "local": "Antequera Cf",
-      "visitante": "Villarreal",
+      "local": "Sevilla",
+      "visitante": "Racing Santander",
       "liga": null
     },
     {
       "posicion": 2,
-      "local": "R. Zaragoza",
-      "visitante": "Barcelona",
+      "local": "Valencia",
+      "visitante": "Espanyol",
       "liga": null
     },
     {
       "posicion": 3,
-      "local": "Fc Cartagena",
-      "visitante": "Sevilla",
+      "local": "Osasuna",
+      "visitante": "Villarreal",
       "liga": null
     },
     {
       "posicion": 4,
-      "local": "Castellón",
-      "visitante": "Albacete",
+      "local": "Barcelona",
+      "visitante": "Real Sociedad",
       "liga": null
     },
     {
       "posicion": 5,
-      "local": "Arosa Sc",
-      "visitante": "At. Madrid",
+      "local": "Rayo Vallecano",
+      "visitante": "Málaga",
       "liga": null
     },
     {
       "posicion": 6,
-      "local": "Cf Rayo Majadahonda",
-      "visitante": "Osasuna",
+      "local": "Celta",
+      "visitante": "At. Madrid",
       "liga": null
     },
     {
       "posicion": 7,
-      "local": "Sant Andreu",
-      "visitante": "Valencia",
+      "local": "Alavés",
+      "visitante": "Elche",
       "liga": null
     },
     {
       "posicion": 8,
-      "local": "Mirandés",
-      "visitante": "Deportivo",
-      "liga": null
-    },
-    {
-      "posicion": 9,
-      "local": "Cádiz",
-      "visitante": "Sporting",
-      "liga": null
-    },
-    {
-      "posicion": 10,
-      "local": "Granada",
-      "visitante": "Athletic Club",
-      "liga": null
-    },
-    {
-      "posicion": 11,
-      "local": "R. Avila",
+      "local": "Deportivo",
       "visitante": "Real Madrid",
       "liga": null
     },
     {
+      "posicion": 9,
+      "local": "Burgos",
+      "visitante": "Girona",
+      "liga": null
+    },
+    {
+      "posicion": 10,
+      "local": "Castellón",
+      "visitante": "Granada",
+      "liga": null
+    },
+    {
+      "posicion": 11,
+      "local": "Ceuta",
+      "visitante": "Eibar",
+      "liga": null
+    },
+    {
       "posicion": 12,
-      "local": "Panathinaikos",
-      "visitante": "Brighton",
+      "local": "Sabadell",
+      "visitante": "Las Palmas",
       "liga": null
     },
     {
       "posicion": 13,
-      "local": "Atalanta",
-      "visitante": "Mjallby",
+      "local": "Sporting",
+      "visitante": "Leganés",
       "liga": null
     },
     {
       "posicion": 14,
-      "local": "Gent",
-      "visitante": "Brann",
+      "local": "Tenerife",
+      "visitante": "R. Oviedo",
       "liga": null
     }
   ],
   "pleno": {
-    "local": "Ajax",
-    "visitante": "Getafe"
+    "local": "Athletic Club",
+    "visitante": "Betis"
   }
 }
