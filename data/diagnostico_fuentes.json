@@ -1,11 +1,10 @@
 {
-  "consultado": "2026-12-19T13:13:58.644969+00:00",
+  "consultado": "2026-12-20T13:17:06.556763+00:00",
   "fuentes": {
     "quinielafutbol": {
       "url": "https://www.quinielafutbol.info/proximas-jornadas-de-la-quiniela.html",
       "accesible": true,
       "jornadas_completas": [
-        31,
         32
       ],
       "fechas_siguiente": [
