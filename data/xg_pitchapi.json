@@ -1495,6 +1495,51 @@
         "goles_visitante": 0,
         "xg_local": 2.85,
         "xg_visitante": 0.89
+      },
+      "m_49tcuR": {
+        "fecha": "2026-12-20",
+        "local": "Rayo Vallecano",
+        "visitante": "Málaga",
+        "goles_local": 3,
+        "goles_visitante": 2,
+        "xg_local": 1.52,
+        "xg_visitante": 2.16
+      },
+      "m_2loTaH": {
+        "fecha": "2026-12-20",
+        "local": "Celta Vigo",
+        "visitante": "Atlético Madrid",
+        "goles_local": 0,
+        "goles_visitante": 2,
+        "xg_local": 0.59,
+        "xg_visitante": 0.95
+      },
+      "m_2hhg1S": {
+        "fecha": "2026-12-20",
+        "local": "Getafe",
+        "visitante": "Levante",
+        "goles_local": 1,
+        "goles_visitante": 0,
+        "xg_local": 1.47,
+        "xg_visitante": 0.19
+      },
+      "m_0s01wq": {
+        "fecha": "2026-12-20",
+        "local": "Deportivo Alavés",
+        "visitante": "Elche",
+        "goles_local": 2,
+        "goles_visitante": 0,
+        "xg_local": 3.15,
+        "xg_visitante": 0.31
+      },
+      "m_1mYzB9": {
+        "fecha": "2026-12-20",
+        "local": "Deportivo A Coruña",
+        "visitante": "Real Madrid",
+        "goles_local": 0,
+        "goles_visitante": 3,
+        "xg_local": 1.22,
+        "xg_visitante": 3.12
       }
     },
     "SP2": {
@@ -3315,6 +3360,51 @@
         "goles_visitante": 3,
         "xg_local": 3.36,
         "xg_visitante": 1.58
+      },
+      "m_1p69To": {
+        "fecha": "2026-12-20",
+        "local": "Albacete",
+        "visitante": "Mallorca",
+        "goles_local": 1,
+        "goles_visitante": 1,
+        "xg_local": 1.54,
+        "xg_visitante": 1.73
+      },
+      "m_3bE7Bo": {
+        "fecha": "2026-12-20",
+        "local": "Tenerife",
+        "visitante": "Real Oviedo",
+        "goles_local": 0,
+        "goles_visitante": 0,
+        "xg_local": 0.73,
+        "xg_visitante": 0.23
+      },
+      "m_0JhxbP": {
+        "fecha": "2026-12-20",
+        "local": "FC Andorra",
+        "visitante": "Cádiz",
+        "goles_local": 1,
+        "goles_visitante": 0,
+        "xg_local": 1.48,
+        "xg_visitante": 0.81
+      },
+      "m_35cbav": {
+        "fecha": "2026-12-20",
+        "local": "Sporting Gijón",
+        "visitante": "Leganés",
+        "goles_local": 3,
+        "goles_visitante": 0,
+        "xg_local": 0.39,
+        "xg_visitante": 0.49
+      },
+      "m_20iSAz": {
+        "fecha": "2026-12-20",
+        "local": "Castellón",
+        "visitante": "Granada",
+        "goles_local": 1,
+        "goles_visitante": 0,
+        "xg_local": 1.83,
+        "xg_visitante": 0.98
       }
     }
   }
