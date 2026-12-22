@@ -1540,6 +1540,15 @@
         "goles_visitante": 3,
         "xg_local": 1.22,
         "xg_visitante": 3.12
+      },
+      "m_00dgg0": {
+        "fecha": "2026-12-21",
+        "local": "Athletic Club",
+        "visitante": "Real Betis",
+        "goles_local": 2,
+        "goles_visitante": 1,
+        "xg_local": 2.23,
+        "xg_visitante": 1.84
       }
     },
     "SP2": {
@@ -3405,6 +3414,15 @@
         "goles_visitante": 0,
         "xg_local": 1.83,
         "xg_visitante": 0.98
+      },
+      "m_2jtMWs": {
+        "fecha": "2026-12-21",
+        "local": "Celta Fortuna",
+        "visitante": "Eldense",
+        "goles_local": 1,
+        "goles_visitante": 3,
+        "xg_local": 1.78,
+        "xg_visitante": 1.58
       }
     }
   }
