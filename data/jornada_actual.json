@@ -1,8 +1,8 @@
 {
-  "numero": 32,
+  "numero": 33,
   "temporada": "2026-2027",
-  "fecha_inicio": "2026-12-26",
-  "fecha_fin": "2026-12-27",
+  "fecha_inicio": "2027-01-02",
+  "fecha_fin": "2027-01-04",
   "estado": "verificada",
   "verificacion": "Composición y fechas extraídas de quinielafutbol",
   "fuentes": [
@@ -11,91 +11,91 @@
   "partidos": [
     {
       "posicion": 1,
-      "local": "Aston Villa",
-      "visitante": "Leeds",
+      "local": "Rayo Vallecano",
+      "visitante": "At. Madrid",
       "liga": null
     },
     {
       "posicion": 2,
-      "local": "Everton",
-      "visitante": "Sunderland",
+      "local": "Levante",
+      "visitante": "Valencia",
       "liga": null
     },
     {
       "posicion": 3,
-      "local": "Fulham",
-      "visitante": "Brighton",
+      "local": "Real Sociedad",
+      "visitante": "Osasuna",
       "liga": null
     },
     {
       "posicion": 4,
-      "local": "Ipswich Town",
-      "visitante": "Brentford",
+      "local": "Villarreal",
+      "visitante": "Sevilla",
       "liga": null
     },
     {
       "posicion": 5,
-      "local": "Tottenham",
-      "visitante": "Bournemouth",
+      "local": "Real Madrid",
+      "visitante": "Getafe",
       "liga": null
     },
     {
       "posicion": 6,
-      "local": "Hull City",
-      "visitante": "Liverpool",
+      "local": "Málaga",
+      "visitante": "Elche",
       "liga": null
     },
     {
       "posicion": 7,
-      "local": "Newcastle",
-      "visitante": "Manchester City",
+      "local": "Racing Santander",
+      "visitante": "Athletic Club",
       "liga": null
     },
     {
       "posicion": 8,
-      "local": "Coventry",
-      "visitante": "Chelsea",
+      "local": "Celta",
+      "visitante": "Deportivo",
       "liga": null
     },
     {
       "posicion": 9,
-      "local": "Manchester United",
-      "visitante": "Nottingham Forest",
+      "local": "Betis",
+      "visitante": "Alavés",
       "liga": null
     },
     {
       "posicion": 10,
-      "local": "Celtic",
-      "visitante": "Motherwell",
+      "local": "Girona",
+      "visitante": "Sabadell",
       "liga": null
     },
     {
       "posicion": 11,
-      "local": "Dundee",
-      "visitante": "St. Mirren",
+      "local": "R. Valladolid",
+      "visitante": "Burgos",
       "liga": null
     },
     {
       "posicion": 12,
-      "local": "Falkirk",
-      "visitante": "Dundee United",
+      "local": "Granada",
+      "visitante": "Almería",
       "liga": null
     },
     {
       "posicion": 13,
-      "local": "St. Johnstone",
-      "visitante": "Aberdeen",
+      "local": "Las Palmas",
+      "visitante": "Tenerife",
       "liga": null
     },
     {
       "posicion": 14,
-      "local": "Kilmarnock",
-      "visitante": "Rangers",
+      "local": "R. Oviedo",
+      "visitante": "Castellón",
       "liga": null
     }
   ],
   "pleno": {
-    "local": "Crystal Palace",
-    "visitante": "Arsenal"
+    "local": "Espanyol",
+    "visitante": "Barcelona"
   }
 }
