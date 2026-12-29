@@ -1,5 +1,5 @@
 {
-  "consultado": "2026-12-28T17:45:36.283818+00:00",
+  "consultado": "2026-12-29T15:46:25.684866+00:00",
   "fuentes": {
     "quinielafutbol": {
       "url": "https://www.quinielafutbol.info/proximas-jornadas-de-la-quiniela.html",
@@ -7,15 +7,12 @@
       "jornadas_completas": [
         33
       ],
-      "fechas_siguiente": [
-        "2027-01-02",
-        "2027-01-04"
-      ]
+      "fechas_siguiente": null
     }
   },
-  "publicacion_automatica": true,
+  "publicacion_automatica": false,
   "fuente_utilizada": "quinielafutbol",
   "respaldo_activado": false,
-  "motivo": "Jornada 33 publicada desde quinielafutbol.",
+  "motivo": "QuinielaFutbol accesible, pero sin jornada 34 completa.",
   "jornadas_coincidentes": []
 }
