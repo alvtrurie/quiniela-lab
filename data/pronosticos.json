@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T15:17:04.779065+00:00",
+  "actualizado": "2027-01-01T15:48:55.209596+00:00",
   "modelo": "Poisson con xG PitchAPI cuando disponible y fallback de goles reales",
   "fuente": "football-data.co.uk",
   "competiciones": {
@@ -68086,24 +68086,24 @@
   },
   "cobertura_extra": {
     "LIGAF": {
-      "ok": true,
+      "ok": false,
       "partidos": 112,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.w.1/scoreboard?dates=2026&limit=500"
+      "error": "Solo 0 partidos completos; mínimo 6"
     },
     "UCL": {
-      "ok": true,
+      "ok": false,
       "partidos": 108,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=2026&limit=500"
+      "error": "Solo 0 partidos completos; mínimo 6"
     },
     "UEL": {
-      "ok": true,
+      "ok": false,
       "partidos": 108,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=2026&limit=500"
+      "error": "Solo 0 partidos completos; mínimo 6"
     },
     "UECL": {
-      "ok": true,
+      "ok": false,
       "partidos": 108,
-      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard?dates=2026&limit=500"
+      "error": "Solo 0 partidos completos; mínimo 6"
     }
   },
   "cobertura_xg": {
